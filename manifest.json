@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-01T08:49:38.317Z",
+ "updated_at": "2026-12-02T07:36:05.981Z",
  "repo_bytes": {
-  "autrex-mods-1": 81143414426
+  "autrex-mods-1": 81145760853
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -102423,9 +102423,27 @@
    "first_seen": "2026-11-29T18:36:51.215Z",
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/671e1350-30f2-4b5a-a4a7-3d684d33725b.webp",
    "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/671e1350-30f2-4b5a-a4a7-3d684d33725b.webp"
+  },
+  "4756a7d3-fe8e-4bb0-939c-0ba0a58c06fe.png": {
+   "repo": "autrex-mods-1",
+   "size": 898409,
+   "first_seen": "2026-12-02T07:36:05.981Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/4756a7d3-fe8e-4bb0-939c-0ba0a58c06fe.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/4756a7d3-fe8e-4bb0-939c-0ba0a58c06fe.png"
+  },
+  "94120aec-e54a-4585-b730-2787eeb9dd8e.png": {
+   "repo": "autrex-mods-1",
+   "size": 1448018,
+   "first_seen": "2026-12-02T07:36:05.981Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/94120aec-e54a-4585-b730-2787eeb9dd8e.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/94120aec-e54a-4585-b730-2787eeb9dd8e.png"
   }
  },
  "image_keys": [
+  "bf8a0c26-54e9-443a-77a4-8f3633727700.jpg",
+  "4756a7d3-fe8e-4bb0-939c-0ba0a58c06fe.png",
+  "94120aec-e54a-4585-b730-2787eeb9dd8e.png",
+  "3c200d54-e38c-4593-9138-c38c7ec3b767.png",
   "817d0d9f-7343-4ec0-b4b6-1e4b981e2d05.png",
   "3ce80eaf-65b9-4e89-fd8f-d2e8698bc000.png",
   "7a606121-bc2a-4e8c-8649-ec414d295550.png",
@@ -102901,12 +102919,8 @@
   "b1f5483a-d4ce-4b5e-b267-47460cdafea8.png",
   "725ceff5-d19f-471d-a0cd-99d4972afb5a.png",
   "c8010963-58e2-4204-9961-3a36f40fabd0.png",
-  "5172e43c-d4b9-424f-aaad-a7b292ad583a.png",
-  "42b6d685-e51c-4dee-8cad-7117cc86d24e.png",
-  "dbc20dac-1ff1-4df8-8b5b-e141d4acb875.png",
-  "cdc5fab1-d529-46ca-b5fe-8d1d4ca17c4d.png",
-  "1ee7b507-83e4-46dc-960b-ec841e49cc00.png"
+  "5172e43c-d4b9-424f-aaad-a7b292ad583a.png"
  ],
- "image_total": 3372,
- "images_crawled_at": "2026-12-01T08:23:09.976Z"
+ "image_total": 3373,
+ "images_crawled_at": "2026-12-02T07:35:34.584Z"
 }
