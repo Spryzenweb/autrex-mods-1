@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-03T12:20:49.641Z",
+ "updated_at": "2026-12-03T12:21:15.576Z",
  "repo_bytes": {
-  "autrex-mods-1": 81182013020
+  "autrex-mods-1": 81236538597
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78287,6 +78287,46 @@
    "first_seen": "2026-12-02T07:36:33.251Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/HoN%20Female%20Announcer%20Pack/HoN-Female-%20Announcer-Pack%20V1.0.0.modpkg"
+  },
+  "RF_Storage1/Part1/DOTA2 Rick And Morty Announcer Pack/DOTA2 Rick And Morty Announcer Pack V16.23 by Ich.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/DOTA2 Rick And Morty Announcer Pack/DOTA2 Rick And Morty Announcer Pack V16.23 by Ich.fantome",
+   "size": 18444933,
+   "first_seen": "2026-12-03T12:21:15.576Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/DOTA2%20Rick%20And%20Morty%20Announcer%20Pack/DOTA2%20Rick%20And%20Morty%20Announcer%20Pack%20V16.23%20by%20Ich.fantome"
+  },
+  "RF_Storage1/Part1/Heroes of Newerth(HoN) Announcer Pack/heroes-of-newerth-hon-announcer-pack V16.23 by Ich.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Heroes of Newerth(HoN) Announcer Pack/heroes-of-newerth-hon-announcer-pack V16.23 by Ich.fantome",
+   "size": 13644035,
+   "first_seen": "2026-12-03T12:21:15.576Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Heroes%20of%20Newerth(HoN)%20Announcer%20Pack/heroes-of-newerth-hon-announcer-pack%20V16.23%20by%20Ich.fantome"
+  },
+  "RF_Storage1/Part1/HoN Flamboyant Announcer Pack/HoN Flamboyant Announcer Pack V16.23 by Ich.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/HoN Flamboyant Announcer Pack/HoN Flamboyant Announcer Pack V16.23 by Ich.fantome",
+   "size": 14142874,
+   "first_seen": "2026-12-03T12:21:15.576Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/HoN%20Flamboyant%20Announcer%20Pack/HoN%20Flamboyant%20Announcer%20Pack%20V16.23%20by%20Ich.fantome"
+  },
+  "RF_Storage1/Part5/HoN Pudding Announcer Pack/HoN-Female- Announcer-Pack V1.0.0.modpkg": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/HoN Pudding Announcer Pack/HoN-Female- Announcer-Pack V1.0.0.modpkg",
+   "size": 4056717,
+   "first_seen": "2026-12-03T12:21:15.576Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/HoN%20Pudding%20Announcer%20Pack/HoN-Female-%20Announcer-Pack%20V1.0.0.modpkg"
+  },
+  "RF_Storage1/Part5/HoN Sexy Announcer Pack/HoN Sexy Announcer Pack V1.0.0.modpkg": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/HoN Sexy Announcer Pack/HoN Sexy Announcer Pack V1.0.0.modpkg",
+   "size": 4237018,
+   "first_seen": "2026-12-03T12:21:15.576Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/HoN%20Sexy%20Announcer%20Pack/HoN%20Sexy%20Announcer%20Pack%20V1.0.0.modpkg"
   }
  },
  "images": {
