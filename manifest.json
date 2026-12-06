@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-06T18:39:44.112Z",
+ "updated_at": "2026-12-06T18:39:57.346Z",
  "repo_bytes": {
-  "autrex-mods-1": 81410650250
+  "autrex-mods-1": 81236538597
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78327,180 +78327,6 @@
    "first_seen": "2026-12-03T12:24:16.746Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/HoN%20Sexy%20Announcer%20Pack/HoN%20Sexy%20Announcer%20Pack%20V1.0.0.modpkg"
-  },
-  "RF_Storage1/Part2/Glorious Tryndamere WR Port/Glorious Tryndamere WR Port_Main.fantome": {
-   "size": 39185679,
-   "too_large": true,
-   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part2/Glorious%20Tryndamere%20WR%20Port/Glorious%20Tryndamere%20WR%20Port_Main.fantome",
-   "first_seen": "2026-12-06T18:38:29.769Z"
-  },
-  "RF_Storage1/Part1/Angela Soraka/Angela Soraka_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/Angela Soraka/Angela Soraka_Main.fantome",
-   "size": 34156404,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Angela%20Soraka/Angela%20Soraka_Main.fantome"
-  },
-  "RF_Storage1/Part1/Darth Vader Diana/Darth Vader Diana_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/Darth Vader Diana/Darth Vader Diana_Main.fantome",
-   "size": 2219410,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Darth%20Vader%20Diana/Darth%20Vader%20Diana_Main.fantome"
-  },
-  "RF_Storage1/Part1/Dehorned Ironscale/Dehorned Ironscale_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/Dehorned Ironscale/Dehorned Ironscale_Main.fantome",
-   "size": 333710,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Dehorned%20Ironscale/Dehorned%20Ironscale_Main.fantome"
-  },
-  "RF_Storage1/Part1/HoN Flamboyant Announcer Pack/HoN Flamboyant Announcer Pack_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/HoN Flamboyant Announcer Pack/HoN Flamboyant Announcer Pack_Main.fantome",
-   "size": 14142874,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/HoN%20Flamboyant%20Announcer%20Pack/HoN%20Flamboyant%20Announcer%20Pack_Main.fantome"
-  },
-  "RF_Storage1/Part1/Mega Chesnaught Zaahen/Mega Chesnaught Zaahen_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/Mega Chesnaught Zaahen/Mega Chesnaught Zaahen_Main.fantome",
-   "size": 6777339,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Chesnaught%20Zaahen/Mega%20Chesnaught%20Zaahen_Main.fantome"
-  },
-  "RF_Storage1/Part1/Pantheon Theme on R/Pantheon Theme on R_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/Pantheon Theme on R/Pantheon Theme on R_Main.fantome",
-   "size": 5944808,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Pantheon%20Theme%20on%20R/Pantheon%20Theme%20on%20R_Main.fantome"
-  },
-  "RF_Storage1/Part1/Saitama Vi/Saitama Vi_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part1/Saitama Vi/Saitama Vi_Main.fantome",
-   "size": 1866009,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Saitama%20Vi/Saitama%20Vi_Main.fantome"
-  },
-  "RF_Storage1/Part2/Dragonslayer Caitlyn/Dragonslayer Caitlyn_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part2/Dragonslayer Caitlyn/Dragonslayer Caitlyn_Main.fantome",
-   "size": 8292599,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part2/Dragonslayer%20Caitlyn/Dragonslayer%20Caitlyn_Main.fantome"
-  },
-  "RF_Storage1/Part2/Enchanting Table Font/Enchanting Table Font_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part2/Enchanting Table Font/Enchanting Table Font_Main.fantome",
-   "size": 3746,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part2/Enchanting%20Table%20Font/Enchanting%20Table%20Font_Main.fantome"
-  },
-  "RF_Storage1/Part2/Feline Weapons Xin Zhao/Feline Weapons Xin Zhao_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part2/Feline Weapons Xin Zhao/Feline Weapons Xin Zhao_Main.fantome",
-   "size": 1041808,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part2/Feline%20Weapons%20Xin%20Zhao/Feline%20Weapons%20Xin%20Zhao_Main.fantome"
-  },
-  "RF_Storage1/Part2/German Announcer/German Announcer_Main_large_file.txt": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part2/German Announcer/German Announcer_Main_large_file.txt",
-   "size": 323,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part2/German%20Announcer/German%20Announcer_Main_large_file.txt"
-  },
-  "RF_Storage1/Part3/Talon Mikasa/Talon Mikasa_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part3/Talon Mikasa/Talon Mikasa_Main.fantome",
-   "size": 6566528,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Talon%20Mikasa/Talon%20Mikasa_Main.fantome"
-  },
-  "RF_Storage1/Part4/Aatrox - Blue/Aatrox - Blue_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Aatrox - Blue/Aatrox - Blue_Main.fantome",
-   "size": 1365560,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Aatrox%20-%20Blue/Aatrox%20-%20Blue_Main.fantome"
-  },
-  "RF_Storage1/Part4/Bloodmoon Yunara/Bloodmoon Yunara_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Bloodmoon Yunara/Bloodmoon Yunara_Main.fantome",
-   "size": 4953434,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Bloodmoon%20Yunara/Bloodmoon%20Yunara_Main.fantome"
-  },
-  "RF_Storage1/Part4/Frozen Elsa Morgana - Classic/Frozen Elsa Morgana - Classic_Frozen Elsa Morgana - Classic Alt.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Frozen Elsa Morgana - Classic/Frozen Elsa Morgana - Classic_Frozen Elsa Morgana - Classic Alt.fantome",
-   "size": 15025649,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Frozen%20Elsa%20Morgana%20-%20Classic/Frozen%20Elsa%20Morgana%20-%20Classic_Frozen%20Elsa%20Morgana%20-%20Classic%20Alt.fantome"
-  },
-  "RF_Storage1/Part4/Frozen Elsa Morgana - Classic/Frozen Elsa Morgana - Classic_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Frozen Elsa Morgana - Classic/Frozen Elsa Morgana - Classic_Main.fantome",
-   "size": 15004594,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Frozen%20Elsa%20Morgana%20-%20Classic/Frozen%20Elsa%20Morgana%20-%20Classic_Main.fantome"
-  },
-  "RF_Storage1/Part4/Glided Tundra  Freljord Sylas/Glided Tundra  Freljord Sylas_Glided Tundra by Tezzed.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Glided Tundra  Freljord Sylas/Glided Tundra  Freljord Sylas_Glided Tundra by Tezzed.fantome",
-   "size": 10137404,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Glided%20Tundra%20%20Freljord%20Sylas/Glided%20Tundra%20%20Freljord%20Sylas_Glided%20Tundra%20by%20Tezzed.fantome"
-  },
-  "RF_Storage1/Part4/Kratos K Sante/Kratos K Sante_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Kratos K Sante/Kratos K Sante_Main.fantome",
-   "size": 5527701,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Kratos%20K%20Sante/Kratos%20K%20Sante_Main.fantome"
-  },
-  "RF_Storage1/Part4/Old Summoners Rift V3 - Cursed/Old Summoners Rift V3 - Cursed_Main_large_file.txt": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Old Summoners Rift V3 - Cursed/Old Summoners Rift V3 - Cursed_Main_large_file.txt",
-   "size": 379,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Old%20Summoners%20Rift%20V3%20-%20Cursed/Old%20Summoners%20Rift%20V3%20-%20Cursed_Main_large_file.txt"
-  },
-  "RF_Storage1/Part4/Syndra Kurumi/Syndra Kurumi_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Syndra Kurumi/Syndra Kurumi_Main.fantome",
-   "size": 13458422,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Syndra%20Kurumi/Syndra%20Kurumi_Main.fantome"
-  },
-  "RF_Storage1/Part4/Verity Gnar/Verity Gnar_Main.fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part4/Verity Gnar/Verity Gnar_Main.fantome",
-   "size": 27292952,
-   "first_seen": "2026-12-06T18:38:52.569Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Verity%20Gnar/Verity%20Gnar_Main.fantome"
   }
  },
  "images": {
@@ -103152,5 +102978,5 @@
   "c8010963-58e2-4204-9961-3a36f40fabd0.png"
  ],
  "image_total": 3374,
- "images_crawled_at": "2026-12-06T18:38:11.900Z"
+ "images_crawled_at": "2026-12-06T18:39:57.344Z"
 }
