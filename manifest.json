@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-12T03:03:06.216Z",
+ "updated_at": "2026-12-12T03:03:17.730Z",
  "repo_bytes": {
-  "autrex-mods-1": 81413362958
+  "autrex-mods-1": 81410650250
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78501,14 +78501,6 @@
    "first_seen": "2026-12-06T18:38:52.569Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Verity%20Gnar/Verity%20Gnar_Main.fantome"
-  },
-  "RF_Storage1/Part2/Gaster Kassadin Ult SFX/Gaster Kassadin SFX (Base + Cosmic Reaver + Count).fantome": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part2/Gaster Kassadin Ult SFX/Gaster Kassadin SFX (Base + Cosmic Reaver + Count).fantome",
-   "size": 2712708,
-   "first_seen": "2026-12-12T03:03:06.216Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part2/Gaster%20Kassadin%20Ult%20SFX/Gaster%20Kassadin%20SFX%20(Base%20%2B%20Cosmic%20Reaver%20%2B%20Count).fantome"
   }
  },
  "images": {
@@ -103160,5 +103152,5 @@
   "725ceff5-d19f-471d-a0cd-99d4972afb5a.png"
  ],
  "image_total": 3374,
- "images_crawled_at": "2026-12-12T03:02:31.424Z"
+ "images_crawled_at": "2026-12-12T03:03:17.729Z"
 }
