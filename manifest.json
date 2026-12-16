@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-16T19:50:16.334Z",
+ "updated_at": "2026-12-16T19:50:38.492Z",
  "repo_bytes": {
-  "autrex-mods-1": 81413362958
+  "autrex-mods-1": 81481166669
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78509,6 +78509,46 @@
    "first_seen": "2026-12-12T03:07:33.531Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part2/Gaster%20Kassadin%20Ult%20SFX/Gaster%20Kassadin%20SFX%20(Base%20%2B%20Cosmic%20Reaver%20%2B%20Count).fantome"
+  },
+  "RF_Storage1/Part1/Enduring Sword Talon chroma VFX/Enduring Sword Talon chroma VFX_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Enduring Sword Talon chroma VFX/Enduring Sword Talon chroma VFX_Main.fantome",
+   "size": 7233728,
+   "first_seen": "2026-12-16T19:50:38.492Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Enduring%20Sword%20Talon%20chroma%20VFX/Enduring%20Sword%20Talon%20chroma%20VFX_Main.fantome"
+  },
+  "RF_Storage1/Part1/Ichigo Kurosaki Wukong/Ichigo Kurosaki Wukong_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Ichigo Kurosaki Wukong/Ichigo Kurosaki Wukong_Main.fantome",
+   "size": 1542754,
+   "first_seen": "2026-12-16T19:50:38.492Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Ichigo%20Kurosaki%20Wukong/Ichigo%20Kurosaki%20Wukong_Main.fantome"
+  },
+  "RF_Storage1/Part4/Anti-Form Sora Briar/Anti-Form Sora Briar_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Anti-Form Sora Briar/Anti-Form Sora Briar_Main.fantome",
+   "size": 25373555,
+   "first_seen": "2026-12-16T19:50:38.492Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Anti-Form%20Sora%20Briar/Anti-Form%20Sora%20Briar_Main.fantome"
+  },
+  "RF_Storage1/Part4/Gohan Ezreal - Classic & Modern/Gohan Ezreal - Classic & Modern_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Gohan Ezreal - Classic & Modern/Gohan Ezreal - Classic & Modern_Main.fantome",
+   "size": 6623901,
+   "first_seen": "2026-12-16T19:50:38.492Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Gohan%20Ezreal%20-%20Classic%20%26%20Modern/Gohan%20Ezreal%20-%20Classic%20%26%20Modern_Main.fantome"
+  },
+  "RF_Storage1/Part4/Mel Bonnie Aishah Sofey/Mel Bonnie Aishah Sofey_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Mel Bonnie Aishah Sofey/Mel Bonnie Aishah Sofey_Main.fantome",
+   "size": 27029773,
+   "first_seen": "2026-12-16T19:50:38.492Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Mel%20Bonnie%20Aishah%20Sofey/Mel%20Bonnie%20Aishah%20Sofey_Main.fantome"
   }
  },
  "images": {
