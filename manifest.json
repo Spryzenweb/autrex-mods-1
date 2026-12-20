@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-20T15:38:19.257Z",
+ "updated_at": "2026-12-20T15:38:39.301Z",
  "repo_bytes": {
-  "autrex-mods-1": 81481166669
+  "autrex-mods-1": 81481331840
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78549,6 +78549,14 @@
    "first_seen": "2026-12-16T19:52:51.529Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Mel%20Bonnie%20Aishah%20Sofey/Mel%20Bonnie%20Aishah%20Sofey_Main.fantome"
+  },
+  "RF_Storage1/Part3/October Font/October Font_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/October Font/October Font_Main.fantome",
+   "size": 165171,
+   "first_seen": "2026-12-20T15:38:39.301Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/October%20Font/October%20Font_Main.fantome"
   }
  },
  "images": {
