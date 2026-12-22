@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-22T08:56:58.074Z",
+ "updated_at": "2026-12-22T17:24:55.915Z",
  "repo_bytes": {
-  "autrex-mods-1": 81481331840
+  "autrex-mods-1": 81483308483
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -102723,9 +102723,45 @@
    "first_seen": "2026-12-02T07:36:05.981Z",
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/94120aec-e54a-4585-b730-2787eeb9dd8e.png",
    "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/94120aec-e54a-4585-b730-2787eeb9dd8e.png"
+  },
+  "c03d1fd7-7884-4560-b950-52856e2b42d5.png": {
+   "repo": "autrex-mods-1",
+   "size": 1095602,
+   "first_seen": "2026-12-22T17:24:55.915Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/c03d1fd7-7884-4560-b950-52856e2b42d5.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/c03d1fd7-7884-4560-b950-52856e2b42d5.png"
+  },
+  "3ac77775-7903-4032-8fe9-3327b8a943a2.png": {
+   "repo": "autrex-mods-1",
+   "size": 71662,
+   "first_seen": "2026-12-22T17:24:55.915Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/3ac77775-7903-4032-8fe9-3327b8a943a2.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/3ac77775-7903-4032-8fe9-3327b8a943a2.png"
+  },
+  "8afca924-e31c-414e-bcc0-86dd4a208019.png": {
+   "repo": "autrex-mods-1",
+   "size": 397721,
+   "first_seen": "2026-12-22T17:24:55.915Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/8afca924-e31c-414e-bcc0-86dd4a208019.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/8afca924-e31c-414e-bcc0-86dd4a208019.png"
+  },
+  "2394f490-ebe4-4fe3-bc82-7e384b805d85.png": {
+   "repo": "autrex-mods-1",
+   "size": 411658,
+   "first_seen": "2026-12-22T17:24:55.915Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/2394f490-ebe4-4fe3-bc82-7e384b805d85.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/2394f490-ebe4-4fe3-bc82-7e384b805d85.png"
   }
  },
  "image_keys": [
+  "dab7e92d-3f84-47fd-a6d3-bcdcace73a36.jpg",
+  "fe60a936-1bd4-4014-b17b-1f6bf9e56a4a.jpg",
+  "c03d1fd7-7884-4560-b950-52856e2b42d5.png",
+  "24c174c2-ee45-4c39-b08c-b349f1a0ce00.png",
+  "3ac77775-7903-4032-8fe9-3327b8a943a2.png",
+  "8afca924-e31c-414e-bcc0-86dd4a208019.png",
+  "2394f490-ebe4-4fe3-bc82-7e384b805d85.png",
+  "08d0238e-5da4-415e-1dce-a2cb719dd400.png",
   "99d14936-9475-4806-7bc8-45013fcdaa00.png",
   "8752c0a8-87b9-4573-971d-af1ef5f5996b.png",
   "bf8a0c26-54e9-443a-77a4-8f3633727700.jpg",
@@ -102915,7 +102951,6 @@
   "f66280b7-a449-44a8-ba38-0d782e79dcd8.jpg",
   "6b2fdcf4-2188-4c8d-b6e3-609f124b18ec.jpg",
   "733eb11f-0706-4559-8b88-34c084c3ee61.png",
-  "666c687b-6ae6-464b-9379-d29b6db106a7.webp",
   "1812be78-4122-44fc-9e8c-0d22852479e6.webp",
   "fcb983b5-9eac-4c37-b8d7-c39574117324.webp",
   "770cbe35-6062-4db9-a300-440e65b81314.png",
@@ -102969,13 +103004,6 @@
   "77fa1de0-4b62-4bb3-9591-4aaa367a8d1a.jpg",
   "2648501e-50ef-498f-949c-ac1655c12213.jpg",
   "d27b61a3-4063-473f-ae48-58f03c1e228e.jpg",
-  "456cbc21-9cab-4f1b-935f-c6871d9faa07.webp",
-  "a9c3a89c-5e7a-4cf0-85f5-1ab5adf8f03b.webp",
-  "bbb56545-23e5-4d05-8ad9-c600a56233bb.webp",
-  "b46d255c-6340-4df3-b1e0-ba6fd1ea17a5.webp",
-  "671e1350-30f2-4b5a-a4a7-3d684d33725b.webp",
-  "74c7b287-a68d-4504-837c-db6bcba8de89.webp",
-  "dc4506d3-b272-4e6c-bfb3-6df555a0c08f.webp",
   "d9053cfe-e90a-4b5c-874e-887f2458ab60.jpg",
   "dd9677f3-2214-421f-8264-b65394c2b79d.png",
   "139055e6-2115-4d0c-1890-74fb7e6e7000.webp",
@@ -103208,5 +103236,5 @@
   "725ceff5-d19f-471d-a0cd-99d4972afb5a.png"
  ],
  "image_total": 3359,
- "images_crawled_at": "2026-12-22T08:36:11.420Z"
+ "images_crawled_at": "2026-12-22T17:24:39.527Z"
 }
