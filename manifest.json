@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-22T17:51:14.574Z",
+ "updated_at": "2026-12-22T22:46:43.710Z",
  "repo_bytes": {
   "autrex-mods-1": 81483308483
  },
@@ -102754,6 +102754,7 @@
   }
  },
  "image_keys": [
+  "6654c0f2-ec10-4e99-8249-fab21123a378.jpg",
   "dab7e92d-3f84-47fd-a6d3-bcdcace73a36.jpg",
   "fe60a936-1bd4-4014-b17b-1f6bf9e56a4a.jpg",
   "c03d1fd7-7884-4560-b950-52856e2b42d5.png",
@@ -103232,9 +103233,8 @@
   "11a95e3b-b78b-4db9-ca28-365eb0cfc900.gif",
   "58da5b26-4ed5-4e3f-a507-f5dbb4eed4c5.png",
   "e5d7141a-34c6-460e-b961-085ccbfadac1.jpg",
-  "b1f5483a-d4ce-4b5e-b267-47460cdafea8.png",
-  "725ceff5-d19f-471d-a0cd-99d4972afb5a.png"
+  "b1f5483a-d4ce-4b5e-b267-47460cdafea8.png"
  ],
- "image_total": 3359,
- "images_crawled_at": "2026-12-22T17:29:14.433Z"
+ "image_total": 3360,
+ "images_crawled_at": "2026-12-22T22:46:43.709Z"
 }
