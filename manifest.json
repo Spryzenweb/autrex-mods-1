@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-24T08:45:37.678Z",
+ "updated_at": "2026-12-24T17:03:48.875Z",
  "repo_bytes": {
-  "autrex-mods-1": 81571763096
+  "autrex-mods-1": 81573689688
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -102847,9 +102847,37 @@
    "first_seen": "2026-12-22T17:29:18.973Z",
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/2394f490-ebe4-4fe3-bc82-7e384b805d85.png",
    "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/2394f490-ebe4-4fe3-bc82-7e384b805d85.png"
+  },
+  "9c705be8-45cb-4d20-b935-cd7d44de203d.png": {
+   "repo": "autrex-mods-1",
+   "size": 781579,
+   "first_seen": "2026-12-24T17:03:48.875Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/9c705be8-45cb-4d20-b935-cd7d44de203d.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/9c705be8-45cb-4d20-b935-cd7d44de203d.png"
+  },
+  "ab7eb379-a019-46c9-aba7-9b5a2631952a.png": {
+   "repo": "autrex-mods-1",
+   "size": 470599,
+   "first_seen": "2026-12-24T17:03:48.875Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/ab7eb379-a019-46c9-aba7-9b5a2631952a.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/ab7eb379-a019-46c9-aba7-9b5a2631952a.png"
+  },
+  "986bdc6c-95eb-43be-a0ee-a9163f83db7f.png": {
+   "repo": "autrex-mods-1",
+   "size": 674414,
+   "first_seen": "2026-12-24T17:03:48.875Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/986bdc6c-95eb-43be-a0ee-a9163f83db7f.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/986bdc6c-95eb-43be-a0ee-a9163f83db7f.png"
   }
  },
  "image_keys": [
+  "9c705be8-45cb-4d20-b935-cd7d44de203d.png",
+  "ab7eb379-a019-46c9-aba7-9b5a2631952a.png",
+  "76c8b2e6-02a2-4315-b204-007b84874600.jpg",
+  "69058e40-d28e-48ae-b534-c75592767900.png",
+  "986bdc6c-95eb-43be-a0ee-a9163f83db7f.png",
+  "5d218bfe-add4-446c-9f3c-5eb0dcc7038e.jpg",
+  "67833430-180e-449f-91e4-0afc095c6c83.jpg",
   "b708ae6e-d462-42b4-a54a-7ae76bdf075e.jpg",
   "6654c0f2-ec10-4e99-8249-fab21123a378.jpg",
   "dab7e92d-3f84-47fd-a6d3-bcdcace73a36.jpg",
@@ -103322,15 +103350,8 @@
   "9ebc5091-868d-446d-80fe-f33a861e2e1c.png",
   "9ad2fe89-463b-4487-afd2-aca2b91ffd11.png",
   "71bce02d-b5ad-4211-be07-59bef96fa598.png",
-  "d0a4a7d7-f01a-4e45-a4f3-202ccc4eafec.png",
-  "7e5d03ec-ef88-4838-9bce-f7651e850fd2.jpg",
-  "367ec7b7-a362-4890-ab0c-2f07d3ce2ee5.png",
-  "88bdafc5-93aa-4cd5-8d79-32834b6cdfd8.png",
-  "03305b62-1142-4aee-8010-d0221bbaa21e.PNG",
-  "11a95e3b-b78b-4db9-ca28-365eb0cfc900.gif",
-  "58da5b26-4ed5-4e3f-a507-f5dbb4eed4c5.png",
-  "e5d7141a-34c6-460e-b961-085ccbfadac1.jpg"
+  "d0a4a7d7-f01a-4e45-a4f3-202ccc4eafec.png"
  ],
- "image_total": 3361,
- "images_crawled_at": "2026-12-24T08:26:14.998Z"
+ "image_total": 3368,
+ "images_crawled_at": "2026-12-24T17:03:41.384Z"
 }
