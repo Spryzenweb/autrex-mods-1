@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-25T08:39:29.643Z",
+ "updated_at": "2026-12-25T08:39:52.930Z",
  "repo_bytes": {
-  "autrex-mods-1": 81573689688
+  "autrex-mods-1": 81697045801
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78653,6 +78653,70 @@
    "first_seen": "2026-12-24T08:31:48.403Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/runeforge.dev%20%20502%20Bad%20gateway/Morgana%20Albedo.fantome"
+  },
+  "RF_Storage1/Part5/Calico Koneko Toujou/Calico Koneko Toujou.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Calico Koneko Toujou/Calico Koneko Toujou.zip",
+   "size": 18172216,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Calico%20Koneko%20Toujou/Calico%20Koneko%20Toujou.zip"
+  },
+  "RF_Storage1/Part5/Celeste Alya Kujou/Celeste Alya Kujou.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Celeste Alya Kujou/Celeste Alya Kujou.zip",
+   "size": 15775523,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Celeste%20Alya%20Kujou/Celeste%20Alya%20Kujou.zip"
+  },
+  "RF_Storage1/Part5/Doorman Nanami Kento/Doorman Nanami Kento.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Doorman Nanami Kento/Doorman Nanami Kento.zip",
+   "size": 22323019,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Doorman%20Nanami%20Kento/Doorman%20Nanami%20Kento.zip"
+  },
+  "RF_Storage1/Part5/Haze/Haze Yor Forger.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Haze/Haze Yor Forger.zip",
+   "size": 12327971,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Haze/Haze%20Yor%20Forger.zip"
+  },
+  "RF_Storage1/Part5/Lash Levi Ackerman/Lash Levi Ackerman.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Lash Levi Ackerman/Lash Levi Ackerman.zip",
+   "size": 13236282,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Lash%20Levi%20Ackerman/Lash%20Levi%20Ackerman.zip"
+  },
+  "RF_Storage1/Part5/Lash Levi Ackerman/Lash Levi Ackerman_[v1.0.0].zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Lash Levi Ackerman/Lash Levi Ackerman_[v1.0.0].zip",
+   "size": 13236282,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Lash%20Levi%20Ackerman/Lash%20Levi%20Ackerman_%5Bv1.0.0%5D.zip"
+  },
+  "RF_Storage1/Part5/Mirage Satoru Gojo/Mirage Satoru Gojo.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Mirage Satoru Gojo/Mirage Satoru Gojo.zip",
+   "size": 16307005,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Mirage%20Satoru%20Gojo/Mirage%20Satoru%20Gojo.zip"
+  },
+  "RF_Storage1/Part5/Wraith Makima/Wraith Makima.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Wraith Makima/Wraith Makima.zip",
+   "size": 11977815,
+   "first_seen": "2026-12-25T08:39:52.930Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Wraith%20Makima/Wraith%20Makima.zip"
   }
  },
  "images": {
