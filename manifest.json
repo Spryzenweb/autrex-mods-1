@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-26T08:21:26.333Z",
+ "updated_at": "2026-12-26T08:21:50.786Z",
  "repo_bytes": {
-  "autrex-mods-1": 81712687274
+  "autrex-mods-1": 81861753783
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -78717,6 +78717,132 @@
    "first_seen": "2026-12-25T08:39:52.930Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Wraith%20Makima/Wraith%20Makima.zip"
+  },
+  "RF_Storage1/Part5/Bebop Luffy Gear 5/Bebop Luffy Gear 5.zip": {
+   "size": 51767178,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Bebop%20Luffy%20Gear%205/Bebop%20Luffy%20Gear%205.zip",
+   "first_seen": "2026-12-26T08:21:42.502Z"
+  },
+  "RF_Storage1/Part5/Billy Akane Tendo (Christmas)/Billy Akane Tendo (Christmas).zip": {
+   "size": 41985590,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Billy%20Akane%20Tendo%20(Christmas)/Billy%20Akane%20Tendo%20(Christmas).zip",
+   "first_seen": "2026-12-26T08:21:42.502Z"
+  },
+  "RF_Storage1/Part5/Graves Nobara Kugisaki (Christmas)/Graves Nobara Kugisaki (Christmas).zip": {
+   "size": 46454471,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Graves%20Nobara%20Kugisaki%20(Christmas)/Graves%20Nobara%20Kugisaki%20(Christmas).zip",
+   "first_seen": "2026-12-26T08:21:42.502Z"
+  },
+  "RF_Storage1/Part5/Haze Femme Soule/Haze Femme Soule.zip": {
+   "size": 45245627,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Haze%20Femme%20Soule/Haze%20Femme%20Soule.zip",
+   "first_seen": "2026-12-26T08:21:42.502Z"
+  },
+  "RF_Storage1/Part5/Holliday Rebecca (Christmas)/Holliday Rebecca (Christmas).zip": {
+   "size": 46557311,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Holliday%20Rebecca%20(Christmas)/Holliday%20Rebecca%20(Christmas).zip",
+   "first_seen": "2026-12-26T08:21:43.143Z"
+  },
+  "RF_Storage1/Part5/Paige Mahiru Shiina (Christmas)/Paige Mahiru Shiina (Christmas).zip": {
+   "size": 38165496,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Paige%20Mahiru%20Shiina%20(Christmas)/Paige%20Mahiru%20Shiina%20(Christmas).zip",
+   "first_seen": "2026-12-26T08:21:43.143Z"
+  },
+  "RF_Storage1/Part5/Viscous Rimuru Tempest/Viscous Rimuru Tempest.zip": {
+   "size": 51364878,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Viscous%20Rimuru%20Tempest/Viscous%20Rimuru%20Tempest.zip",
+   "first_seen": "2026-12-26T08:21:43.143Z"
+  },
+  "RF_Storage1/Part5/Wraith Maria Kujou (Christmas)/Wraith Maria Kujou (Christmas).zip": {
+   "size": 49364391,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Wraith%20Maria%20Kujou%20(Christmas)/Wraith%20Maria%20Kujou%20(Christmas).zip",
+   "first_seen": "2026-12-26T08:21:43.374Z"
+  },
+  "RF_Storage1/Part5/Yamato Zero Two (Christmas)/Yamato Zero Two (Christmas).zip": {
+   "size": 41533904,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Yamato%20Zero%20Two%20(Christmas)/Yamato%20Zero%20Two%20(Christmas).zip",
+   "first_seen": "2026-12-26T08:21:43.374Z"
+  },
+  "RF_Storage1/Part5/Apollo Asta/Apollo Asta.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Apollo Asta/Apollo Asta.zip",
+   "size": 20511043,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Apollo%20Asta/Apollo%20Asta.zip"
+  },
+  "RF_Storage1/Part5/Lash Mikey/Lash Mikey.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Lash Mikey/Lash Mikey.zip",
+   "size": 21873340,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Lash%20Mikey/Lash%20Mikey.zip"
+  },
+  "RF_Storage1/Part5/Paige Kaoruko Waguri/Paige Kaoruko Waguri.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Paige Kaoruko Waguri/Paige Kaoruko Waguri.zip",
+   "size": 15693479,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Paige%20Kaoruko%20Waguri/Paige%20Kaoruko%20Waguri.zip"
+  },
+  "RF_Storage1/Part5/Paradox Nepgear/Nepgear_Paradox.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Paradox Nepgear/Nepgear_Paradox.zip",
+   "size": 13140128,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Paradox%20Nepgear/Nepgear_Paradox.zip"
+  },
+  "RF_Storage1/Part5/Seven Akeno Himejima/Seven Akeno Himejima.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Seven Akeno Himejima/Seven Akeno Himejima.zip",
+   "size": 18508681,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Seven%20Akeno%20Himejima/Seven%20Akeno%20Himejima.zip"
+  },
+  "RF_Storage1/Part5/Vindicta Siesta/Vindicta Siesta.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Vindicta Siesta/Vindicta Siesta.zip",
+   "size": 13067759,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Vindicta%20Siesta/Vindicta%20Siesta.zip"
+  },
+  "RF_Storage1/Part5/Violet Nino Nakano (Christmas)/Violet Nino Nakano (Christmas).zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Violet Nino Nakano (Christmas)/Violet Nino Nakano (Christmas).zip",
+   "size": 354,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Violet%20Nino%20Nakano%20(Christmas)/Violet%20Nino%20Nakano%20(Christmas).zip"
+  },
+  "RF_Storage1/Part5/Vyper Boa Hancock (Christmas)/Vyper Boa Hancock (Christmas).zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Vyper Boa Hancock (Christmas)/Vyper Boa Hancock (Christmas).zip",
+   "size": 34007860,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Vyper%20Boa%20Hancock%20(Christmas)/Vyper%20Boa%20Hancock%20(Christmas).zip"
+  },
+  "RF_Storage1/Part5/Wraith Marin Kitagawa/Wraith Marin Kitagawa.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Wraith Marin Kitagawa/Wraith Marin Kitagawa.zip",
+   "size": 12263865,
+   "first_seen": "2026-12-26T08:21:50.786Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Wraith%20Marin%20Kitagawa/Wraith%20Marin%20Kitagawa.zip"
   }
  },
  "images": {
