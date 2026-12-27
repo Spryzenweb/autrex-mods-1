@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-27T08:18:13.760Z",
+ "updated_at": "2026-12-27T08:18:30.194Z",
  "repo_bytes": {
   "autrex-mods-1": 81864664977
  },
@@ -78843,6 +78843,12 @@
    "first_seen": "2026-12-26T08:24:04.796Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Wraith%20Marin%20Kitagawa/Wraith%20Marin%20Kitagawa.zip"
+  },
+  "RF_Storage1/Part5/Drifter Ken Kaneki/Drifter Ken Kaneki.zip": {
+   "size": 41511223,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part5/Drifter%20Ken%20Kaneki/Drifter%20Ken%20Kaneki.zip",
+   "first_seen": "2026-12-27T08:18:30.194Z"
   }
  },
  "images": {
