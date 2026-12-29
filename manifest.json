@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-29T10:09:18.181Z",
+ "updated_at": "2026-12-29T10:11:54.855Z",
  "repo_bytes": {
-  "autrex-mods-1": 14848037452
+  "autrex-mods-1": 16122420776
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -15523,6 +15523,1276 @@
    "first_seen": "2026-12-29T10:09:11.208Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-2018-1-1-2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard Udyr 2.0.0.fantome": {
+   "size": 46860715,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old%20Spirit%20Guard%20Udyr%202.0.0.fantome",
+   "first_seen": "2026-12-29T10:09:26.031Z"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard Udyr 2.0.1.fantome": {
+   "size": 46861111,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old%20Spirit%20Guard%20Udyr%202.0.1.fantome",
+   "first_seen": "2026-12-29T10:09:26.031Z"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard Udyr 3.0.0.fantome": {
+   "size": 48441597,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old%20Spirit%20Guard%20Udyr%203.0.0.fantome",
+   "first_seen": "2026-12-29T10:09:27.317Z"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard Udyr 3.1.0.fantome": {
+   "size": 44777910,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old%20Spirit%20Guard%20Udyr%203.1.0.fantome",
+   "first_seen": "2026-12-29T10:09:27.317Z"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/BW Overlimit Katarina V1.0 by p1mek_[1.2.5].fantome": {
+   "size": 46431103,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Overlimit%20Katarina/BW%20Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B1.2.5%5D.fantome",
+   "first_seen": "2026-12-29T10:09:30.449Z"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-2018-1-1-3_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-2018-1-1-3_large_file.txt",
+   "size": 354,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-2018-1-1-3_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-muhfack-edit-1-1-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-muhfack-edit-1-1-1_large_file.txt",
+   "size": 378,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-muhfack-edit-1-1-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-muhfack-edit-1-1-2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-muhfack-edit-1-1-2_large_file.txt",
+   "size": 378,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-muhfack-edit-1-1-2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-muhfack-edit-1-1-3_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-muhfack-edit-1-1-3_large_file.txt",
+   "size": 378,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-muhfack-edit-1-1-3_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-old-old-s1-s8-1-1-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-old-old-s1-s8-1-1-1_large_file.txt",
+   "size": 381,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-old-old-s1-s8-1-1-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-old-old-s1-s8-1-1-2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-old-old-s1-s8-1-1-2_large_file.txt",
+   "size": 381,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-old-old-s1-s8-1-1-2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-old-old-s1-s8-1-1-3_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-leesin-old-old-s1-s8-1-1-3_large_file.txt",
+   "size": 381,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-leesin-old-old-s1-s8-1-1-3_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-muay-thai_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/old-muay-thai_1.0.0.fantome",
+   "size": 146,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/old-muay-thai_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/oldmodelonly-muhfack-1-1-3_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/oldmodelonly-muhfack-1-1-3_large_file.txt",
+   "size": 369,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/oldmodelonly-muhfack-1-1-3_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/oldmodelonly-muhfack_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Muay thai Leesin (read description) Lee sin/oldmodelonly-muhfack_large_file.txt",
+   "size": 351,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Muay%20thai%20Leesin%20(read%20description)%20Lee%20sin/oldmodelonly-muhfack_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/og-pulsefire-ezreal_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/og-pulsefire-ezreal_1.0.0.fantome",
+   "size": 31418050,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/og-pulsefire-ezreal_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/old-pulsefire-ezreal_4.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/old-pulsefire-ezreal_4.0.0.fantome",
+   "size": 31702502,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/old-pulsefire-ezreal_4.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/primefire-ezreal_2.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/primefire-ezreal_2.0.0.fantome",
+   "size": 31508132,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/primefire-ezreal_2.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/primefire-ezreal_2.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/primefire-ezreal_2.1.0.fantome",
+   "size": 31511778,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/primefire-ezreal_2.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/primefire-ezreal_3.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/primefire-ezreal_3.0.0.fantome",
+   "size": 33281215,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/primefire-ezreal_3.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/pulsefire-fix-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/pulsefire-fix-1-0-0.fantome",
+   "size": 20918601,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/pulsefire-fix-1-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Old Pulsefire Ezreal/pulsefire-fix_1.0.0_[5.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Pulsefire Ezreal/pulsefire-fix_1.0.0_[5.0.0].fantome",
+   "size": 20918601,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Pulsefire%20Ezreal/pulsefire-fix_1.0.0_%5B5.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Red Blue Indicators/Old Red Blue Indicators 16.22_[v3.2.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Red Blue Indicators/Old Red Blue Indicators 16.22_[v3.2.0].fantome",
+   "size": 477403,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Red%20Blue%20Indicators/Old%20Red%20Blue%20Indicators%2016.22_%5Bv3.2.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Red Blue Indicators/Old Red Blue Indicators 3.2.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Red Blue Indicators/Old Red Blue Indicators 3.2.1.fantome",
+   "size": 4487445,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Red%20Blue%20Indicators/Old%20Red%20Blue%20Indicators%203.2.1.fantome"
+  },
+  "RF_Storage1/Part1/Old Red Blue Indicators/old-red-blue-indicators-v3-0-by-uygar-exe.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Red Blue Indicators/old-red-blue-indicators-v3-0-by-uygar-exe.fantome",
+   "size": 418953,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Red%20Blue%20Indicators/old-red-blue-indicators-v3-0-by-uygar-exe.fantome"
+  },
+  "RF_Storage1/Part1/Old Red Blue Indicators/old-red-blue-indicators-v3-1-by-uygar-exe.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Red Blue Indicators/old-red-blue-indicators-v3-1-by-uygar-exe.fantome",
+   "size": 452974,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Red%20Blue%20Indicators/old-red-blue-indicators-v3-1-by-uygar-exe.fantome"
+  },
+  "RF_Storage1/Part1/Old Red Blue Indicators/old-red-blue-indicators_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Red Blue Indicators/old-red-blue-indicators_1.0.0.fantome",
+   "size": 1204974,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Red%20Blue%20Indicators/old-red-blue-indicators_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-1-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-1-old-rengar-rebirth.fantome",
+   "size": 16831198,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-1-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-2-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-2-old-rengar-rebirth.fantome",
+   "size": 16829408,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-2-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-3-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-3-old-rengar-rebirth.fantome",
+   "size": 16026118,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-3-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-4-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-4-old-rengar-rebirth.fantome",
+   "size": 16397352,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-4-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-5-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-5-old-rengar-rebirth.fantome",
+   "size": 16379631,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-5-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-6-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-6-old-rengar-rebirth.fantome",
+   "size": 16034548,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-6-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/1-2-7-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/1-2-7-old-rengar-rebirth.fantome",
+   "size": 15924100,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/1-2-7-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.0.7.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.0.7.fantome",
+   "size": 17439072,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/old-rengar-rebirth_1.0.7.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.0.8.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.0.8.fantome",
+   "size": 17438403,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/old-rengar-rebirth_1.0.8.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.0.9.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.0.9.fantome",
+   "size": 17416530,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/old-rengar-rebirth_1.0.9.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.1.0.fantome",
+   "size": 17421507,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/old-rengar-rebirth_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/old-rengar-rebirth_1.2.0.fantome",
+   "size": 16868983,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/old-rengar-rebirth_1.2.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v1-2-8-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v1-2-8-old-rengar-rebirth.fantome",
+   "size": 13409415,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v1-2-8-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v128-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v128-old-rengar-rebirth.fantome",
+   "size": 13408661,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v128-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v129-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v129-old-rengar-rebirth.fantome",
+   "size": 13222607,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v129-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v130-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v130-old-rengar-rebirth.fantome",
+   "size": 13038518,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v130-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v131-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v131-old-rengar-rebirth.fantome",
+   "size": 12526547,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v131-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v132-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v132-old-rengar-rebirth.fantome",
+   "size": 12515061,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v132-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v133-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v133-old-rengar-rebirth.fantome",
+   "size": 12429933,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v133-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v134-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v134-old-rengar-rebirth.fantome",
+   "size": 13564394,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v134-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v135-old-rengar-rebirth.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v135-old-rengar-rebirth.fantome",
+   "size": 13559892,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v135-old-rengar-rebirth.fantome"
+  },
+  "RF_Storage1/Part1/Old Rengar Rebirth/v136-old-rengar-rebirth.modpkg": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rengar Rebirth/v136-old-rengar-rebirth.modpkg",
+   "size": 13041438,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rengar%20Rebirth/v136-old-rengar-rebirth.modpkg"
+  },
+  "RF_Storage1/Part1/Old Rumble/old-rumble_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Rumble/old-rumble_1.0.0.fantome",
+   "size": 1246130,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Rumble/old-rumble_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Runes VFX/Old_Runes_v2.5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Runes VFX/Old_Runes_v2.5.fantome",
+   "size": 1705491,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Runes%20VFX/Old_Runes_v2.5.fantome"
+  },
+  "RF_Storage1/Part1/Old Runes VFX/old-runes-vfx-2-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Runes VFX/old-runes-vfx-2-0-0.fantome",
+   "size": 1705491,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Runes%20VFX/old-runes-vfx-2-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Old Runes VFX/old-runes-vfx_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Runes VFX/old-runes-vfx_1.0.0.fantome",
+   "size": 1697179,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Runes%20VFX/old-runes-vfx_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard V1.0.7 by UygarExe_[1.0.8].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard V1.0.7 by UygarExe_[1.0.8].fantome",
+   "size": 22187387,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old%20Spirit%20Guard%20V1.0.7%20by%20UygarExe_%5B1.0.8%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old_SGU_v1.0.9.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/Old_SGU_v1.0.9.fantome",
+   "size": 20368620,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old_SGU_v1.0.9.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr-1-0-6.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr-1-0-6.fantome",
+   "size": 24934439,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr-1-0-6.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr-1-0-7.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr-1-0-7.fantome",
+   "size": 24981400,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr-1-0-7.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.0.fantome",
+   "size": 29246885,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.1.fantome",
+   "size": 29430847,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.2.fantome",
+   "size": 29134713,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr_1.0.2.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.3.fantome",
+   "size": 21988878,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr_1.0.3.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.4.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.4.fantome",
+   "size": 24695731,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr_1.0.4.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-udyr_1.0.5.fantome",
+   "size": 24697401,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-udyr_1.0.5.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-v1-0-7-by-uygar-exe.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/old-spirit-guard-v1-0-7-by-uygar-exe.fantome",
+   "size": 22187387,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/old-spirit-guard-v1-0-7-by-uygar-exe.fantome"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.2.6_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.2.6_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.2.6_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.0_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.3.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.1_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.3.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.2_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.3.2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.4_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.4_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.3.4_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.5_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.5_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.3.5_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.7_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/beach_1.3.7_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/beach_1.3.7_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/old-sr-v2-beach-16-18-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/old-sr-v2-beach-16-18-0_large_file.txt",
+   "size": 342,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/old-sr-v2-beach-16-18-0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/old-sr-v2-beach-16-18-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/old-sr-v2-beach-16-18-1_large_file.txt",
+   "size": 342,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/old-sr-v2-beach-16-18-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/old-summoners-rift-v2-beach-day-by-the-killerey-x-yurixy_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Beach/old-summoners-rift-v2-beach-day-by-the-killerey-x-yurixy_large_file.txt",
+   "size": 441,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Beach/old-summoners-rift-v2-beach-day-by-the-killerey-x-yurixy_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.2.6_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.2.6_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.2.6_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.0_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.3.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.1_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.3.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.2_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.3.2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.4_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.4_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.3.4_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.5_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.5_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.3.5_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.7_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/cursed_1.3.7_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/cursed_1.3.7_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/old-sr-v2-cursed-16-18-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/old-sr-v2-cursed-16-18-0_large_file.txt",
+   "size": 346,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/old-sr-v2-cursed-16-18-0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/old-sr-v2-cursed-16-18-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/old-sr-v2-cursed-16-18-1_large_file.txt",
+   "size": 346,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/old-sr-v2-cursed-16-18-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/old-summoners-rift-v2-cursed-rift-night-version-by-the-killerey_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Cursed/old-summoners-rift-v2-cursed-rift-night-version-by-the-killerey_large_file.txt",
+   "size": 463,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Cursed/old-summoners-rift-v2-cursed-rift-night-version-by-the-killerey_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.2.6_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.2.6_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.2.6_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.0_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.3.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.1_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.3.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.2_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.3.2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.4_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.4_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.3.4_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.5_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.5_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.3.5_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.7_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/day_1.3.7_large_file.txt",
+   "size": 298,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/day_1.3.7_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/old-sr-v2-day-16-18-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/old-sr-v2-day-16-18-0_large_file.txt",
+   "size": 334,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/old-sr-v2-day-16-18-0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/old-sr-v2-day-16-18-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/old-sr-v2-day-16-18-1_large_file.txt",
+   "size": 334,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/old-sr-v2-day-16-18-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Day/old-summoners-rift-v2-by-the-killerey_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Day/old-summoners-rift-v2-by-the-killerey_large_file.txt",
+   "size": 382,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Day/old-summoners-rift-v2-by-the-killerey_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.2.6_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.2.6_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.2.6_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.0_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.3.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.1_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.3.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.2_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.3.2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.4_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.4_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.3.4_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.5_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.5_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.3.5_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.7_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/night_1.3.7_large_file.txt",
+   "size": 306,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/night_1.3.7_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/old-sr-v2-night-16-18-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/old-sr-v2-night-16-18-0_large_file.txt",
+   "size": 342,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/old-sr-v2-night-16-18-0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/old-sr-v2-night-16-18-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/old-sr-v2-night-16-18-1_large_file.txt",
+   "size": 342,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/old-sr-v2-night-16-18-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Night/old-summoners-rift-v2-night-by-the-killerey_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Night/old-summoners-rift-v2-night-by-the-killerey_large_file.txt",
+   "size": 402,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Night/old-summoners-rift-v2-night-by-the-killerey_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/old-rift-of-the-unbound-by-the-killerey_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/old-rift-of-the-unbound-by-the-killerey_large_file.txt",
+   "size": 392,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/old-rift-of-the-unbound-by-the-killerey_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/old-sr-v2-unbound-16-18-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/old-sr-v2-unbound-16-18-0_large_file.txt",
+   "size": 350,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/old-sr-v2-unbound-16-18-0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/old-sr-v2-unbound-16-18-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/old-sr-v2-unbound-16-18-1_large_file.txt",
+   "size": 350,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/old-sr-v2-unbound-16-18-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.2.6_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.2.6_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.2.6_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.0_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.3.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.1_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.3.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.2_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.3.2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.4_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.4_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.3.4_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.5_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.5_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.3.5_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.7_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Unbound/unbound_1.3.7_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Unbound/unbound_1.3.7_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/old-sr-v2-winter-16-18-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/old-sr-v2-winter-16-18-0_large_file.txt",
+   "size": 346,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/old-sr-v2-winter-16-18-0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/old-sr-v2-winter-16-18-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/old-sr-v2-winter-16-18-1_large_file.txt",
+   "size": 346,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/old-sr-v2-winter-16-18-1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/old-winters-rift-v2-by-the-killerey_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/old-winters-rift-v2-by-the-killerey_large_file.txt",
+   "size": 379,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/old-winters-rift-v2-by-the-killerey_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.2.6_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.2.6_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.2.6_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.0_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.3.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.1_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.3.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.2_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.3.2_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.4_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.4_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.3.4_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.5_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.5_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.3.5_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.7_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Summoners Rift V2 - Winter/winter_1.3.7_large_file.txt",
+   "size": 310,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Summoners%20Rift%20V2%20-%20Winter/winter_1.3.7_large_file.txt"
+  },
+  "RF_Storage1/Part1/Old Wards Season 4/Old Season 4 Wards by Moga v16.2.1.1.59_[1602.1.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Wards Season 4/Old Season 4 Wards by Moga v16.2.1.1.59_[1602.1.1].fantome",
+   "size": 991389,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Wards%20Season%204/Old%20Season%204%20Wards%20by%20Moga%20v16.2.1.1.59_%5B1602.1.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Wards Season 4/old-season-4-wards-by-moga-v16-2-1-1-59.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Wards Season 4/old-season-4-wards-by-moga-v16-2-1-1-59.fantome",
+   "size": 991389,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Wards%20Season%204/old-season-4-wards-by-moga-v16-2-1-1-59.fantome"
+  },
+  "RF_Storage1/Part1/Old Wards Season 4/old-wards-season-4_159.1.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Wards Season 4/old-wards-season-4_159.1.1.fantome",
+   "size": 1012176,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Wards%20Season%204/old-wards-season-4_159.1.1.fantome"
+  },
+  "RF_Storage1/Part1/Old Wards Season 4/old-wards-season-4_159.1.1_[159.1.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Wards Season 4/old-wards-season-4_159.1.1_[159.1.1].fantome",
+   "size": 1012176,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Wards%20Season%204/old-wards-season-4_159.1.1_%5B159.1.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod-1-3-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod-1-3-0.fantome",
+   "size": 26992,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod-1-3-0.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod-1-3-1-2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod-1-3-1-2.fantome",
+   "size": 26611,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod-1-3-1-2.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod-1-3-1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod-1-3-1.fantome",
+   "size": 26974,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod-1-3-1.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.0.0.fantome",
+   "size": 26912,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.1.0.fantome",
+   "size": 26917,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.1.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.1.1.fantome",
+   "size": 26917,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod_1.1.1.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.2.0.fantome",
+   "size": 26902,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod_1.2.0.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.3.1 (2)_[1.3.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.3.1 (2)_[1.3.2].fantome",
+   "size": 26611,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod_1.3.1%20(2)_%5B1.3.2%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.3.1 (2)_[1.3.3].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/old-yasuo-vfx-base-mod_1.3.1 (2)_[1.3.3].fantome",
+   "size": 34537,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/old-yasuo-vfx-base-mod_1.3.1%20(2)_%5B1.3.3%5D.fantome"
+  },
+  "RF_Storage1/Part1/Old Yasuo VFX Base Mod/z-old-yasuo-vfx-base-mod-1-4-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Yasuo VFX Base Mod/z-old-yasuo-vfx-base-mod-1-4-0.fantome",
+   "size": 36512,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Yasuo%20VFX%20Base%20Mod/z-old-yasuo-vfx-base-mod-1-4-0.fantome"
+  },
+  "RF_Storage1/Part1/Old item icons/old-item-icons_15.24.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old item icons/old-item-icons_15.24.1.fantome",
+   "size": 2135053,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20item%20icons/old-item-icons_15.24.1.fantome"
+  },
+  "RF_Storage1/Part1/Old item icons/old-item-icons_16.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old item icons/old-item-icons_16.0.1.fantome",
+   "size": 2237102,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20item%20icons/old-item-icons_16.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Old item icons/old-item-icons_25.15.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old item icons/old-item-icons_25.15.1.fantome",
+   "size": 2136643,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20item%20icons/old-item-icons_25.15.1.fantome"
+  },
+  "RF_Storage1/Part1/One True King Mordekaiser/one-true-king-mordekaiser_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/One True King Mordekaiser/one-true-king-mordekaiser_1.0.0.fantome",
+   "size": 19253846,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/One%20True%20King%20Mordekaiser/one-true-king-mordekaiser_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/One True King Mordekaiser/one-true-king-mordekaiser_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/One True King Mordekaiser/one-true-king-mordekaiser_1.0.1.fantome",
+   "size": 19278319,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/One%20True%20King%20Mordekaiser/one-true-king-mordekaiser_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/One True King Mordekaiser/the-one-true-king-mordekaiser.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/One True King Mordekaiser/the-one-true-king-mordekaiser.fantome",
+   "size": 19156284,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/One%20True%20King%20Mordekaiser/the-one-true-king-mordekaiser.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/BW Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/BW Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome",
+   "size": 10812845,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/BW%20Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B3.3.3%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/BW Overlimit Katarina V1.0.0 by p1mek_[2.2.5].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/BW Overlimit Katarina V1.0.0 by p1mek_[2.2.5].fantome",
+   "size": 28815843,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/BW%20Overlimit%20Katarina%20V1.0.0%20by%20p1mek_%5B2.2.5%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Gold Overlimit Katarina V1.0 by p1mek_[1.2.5].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Gold Overlimit Katarina V1.0 by p1mek_[1.2.5].fantome",
+   "size": 26447523,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Gold%20Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B1.2.5%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Gold Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Gold Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome",
+   "size": 10409002,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Gold%20Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B3.3.3%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Green Overlimit Katarina V1.0 by p1mek_[1.2.5].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Green Overlimit Katarina V1.0 by p1mek_[1.2.5].fantome",
+   "size": 29064212,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Green%20Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B1.2.5%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Green Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Green Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome",
+   "size": 12852979,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Green%20Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B3.3.3%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Overlimit Katarina V1.0 by p1mek (1)_[1.2.5].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Overlimit Katarina V1.0 by p1mek (1)_[1.2.5].fantome",
+   "size": 29184735,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Overlimit%20Katarina%20V1.0%20by%20p1mek%20(1)_%5B1.2.5%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Overlimit Katarina V1.0 by p1mek_[2.2.5].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Overlimit Katarina V1.0 by p1mek_[2.2.5].fantome",
+   "size": 29428621,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B2.2.5%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/Overlimit Katarina V1.0 by p1mek_[3.3.3].fantome",
+   "size": 12630095,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/Overlimit%20Katarina%20V1.0%20by%20p1mek_%5B3.3.3%5D.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/bw-overlimit-katarina-v1-0-0-by-p1mek.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/bw-overlimit-katarina-v1-0-0-by-p1mek.fantome",
+   "size": 28815843,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/bw-overlimit-katarina-v1-0-0-by-p1mek.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/bw-overlimit-katarina-v1-0-by-p1mek.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/bw-overlimit-katarina-v1-0-by-p1mek.fantome",
+   "size": 27007544,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/bw-overlimit-katarina-v1-0-by-p1mek.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/gold-katarina-v1-0-by-p1mek.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/gold-katarina-v1-0-by-p1mek.fantome",
+   "size": 26393995,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/gold-katarina-v1-0-by-p1mek.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/gold-overlimit-katarina-v1-0-by-p1mek.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/gold-overlimit-katarina-v1-0-by-p1mek.fantome",
+   "size": 26447523,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/gold-overlimit-katarina-v1-0-by-p1mek.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/green-overlimit-katarina-v1-0-by-p1mek.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/green-overlimit-katarina-v1-0-by-p1mek.fantome",
+   "size": 29011482,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/green-overlimit-katarina-v1-0-by-p1mek.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/overlimit-katarina-v1-0-by-p1mek-1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/overlimit-katarina-v1-0-by-p1mek-1.fantome",
+   "size": 29184735,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/overlimit-katarina-v1-0-by-p1mek-1.fantome"
+  },
+  "RF_Storage1/Part1/Overlimit Katarina/overlimit-katarina-v1-0-by-p1mek.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Overlimit Katarina/overlimit-katarina-v1-0-by-p1mek.fantome",
+   "size": 29131178,
+   "first_seen": "2026-12-29T10:11:54.854Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Overlimit%20Katarina/overlimit-katarina-v1-0-by-p1mek.fantome"
   }
  },
  "images": {
