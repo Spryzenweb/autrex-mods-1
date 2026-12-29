@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-29T20:17:21.660Z",
+ "updated_at": "2026-12-29T20:19:16.440Z",
  "repo_bytes": {
-  "autrex-mods-1": 70740836244
+  "autrex-mods-1": 72064523554
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -72119,6 +72119,930 @@
    "first_seen": "2026-12-29T20:14:59.694Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/RuanMei%20Hwei/ruan-mei-hwei-v1-0-1-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part4/Sett Draken/sett-draken.fantome": {
+   "size": 49829808,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part4/Sett%20Draken/sett-draken.fantome",
+   "first_seen": "2026-12-29T20:17:40.645Z"
+  },
+  "RF_Storage1/Part4/Soraka Kei/soraka-kei.fantome": {
+   "size": 52339032,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part4/Soraka%20Kei/soraka-kei.fantome",
+   "first_seen": "2026-12-29T20:17:42.468Z"
+  },
+  "RF_Storage1/Part4/RuanMei Hwei/ruanmei-hwei-1-0-2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/RuanMei Hwei/ruanmei-hwei-1-0-2.fantome",
+   "size": 15727154,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/RuanMei%20Hwei/ruanmei-hwei-1-0-2.fantome"
+  },
+  "RF_Storage1/Part4/Rubric Marine Garen/rubric-marine-garen-by-total-griller.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Rubric Marine Garen/rubric-marine-garen-by-total-griller.fantome",
+   "size": 10733128,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Rubric%20Marine%20Garen/rubric-marine-garen-by-total-griller.fantome"
+  },
+  "RF_Storage1/Part4/Ruined Braziers/ruined-braziers.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Ruined Braziers/ruined-braziers.fantome",
+   "size": 902096,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Ruined%20Braziers/ruined-braziers.fantome"
+  },
+  "RF_Storage1/Part4/Rumble - Updated Splash and Spells/rumble-updated-icons-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Rumble - Updated Splash and Spells/rumble-updated-icons-v1-0-0-by-aryas-demise.fantome",
+   "size": 109277,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Rumble%20-%20Updated%20Splash%20and%20Spells/rumble-updated-icons-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part4/Ryley Robinson (Subnautica) as Aphelios/ryley-robinson-as-aphelios-1-2-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Ryley Robinson (Subnautica) as Aphelios/ryley-robinson-as-aphelios-1-2-0_large_file.txt",
+   "size": 379,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Ryley%20Robinson%20(Subnautica)%20as%20Aphelios/ryley-robinson-as-aphelios-1-2-0_large_file.txt"
+  },
+  "RF_Storage1/Part4/Ryley Robinson (Subnautica) as Aphelios/ryley-robinson-as-aphelios-v1-0-0-by-frehlty_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Ryley Robinson (Subnautica) as Aphelios/ryley-robinson-as-aphelios-v1-0-0-by-frehlty_large_file.txt",
+   "size": 415,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Ryley%20Robinson%20(Subnautica)%20as%20Aphelios/ryley-robinson-as-aphelios-v1-0-0-by-frehlty_large_file.txt"
+  },
+  "RF_Storage1/Part4/Ryley Robinson (Subnautica) as Aphelios/ryley-robinson-as-aphelios-v1-1-by-frehlty_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Ryley Robinson (Subnautica) as Aphelios/ryley-robinson-as-aphelios-v1-1-by-frehlty_large_file.txt",
+   "size": 409,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Ryley%20Robinson%20(Subnautica)%20as%20Aphelios/ryley-robinson-as-aphelios-v1-1-by-frehlty_large_file.txt"
+  },
+  "RF_Storage1/Part4/Ryze Gojo/ryze-gojo.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Ryze Gojo/ryze-gojo.fantome",
+   "size": 14333163,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Ryze%20Gojo/ryze-gojo.fantome"
+  },
+  "RF_Storage1/Part4/Ryze Light/ryze-light.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Ryze Light/ryze-light.fantome",
+   "size": 14129515,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Ryze%20Light/ryze-light.fantome"
+  },
+  "RF_Storage1/Part4/SANS THE SKELETON UNDERTALE - Vayne/sans-undertale-vayne-1-0-1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/SANS THE SKELETON UNDERTALE - Vayne/sans-undertale-vayne-1-0-1.fantome",
+   "size": 25432020,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/SANS%20THE%20SKELETON%20UNDERTALE%20-%20Vayne/sans-undertale-vayne-1-0-1.fantome"
+  },
+  "RF_Storage1/Part4/Samira Genya/samira-genya.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samira Genya/samira-genya.fantome",
+   "size": 21702429,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samira%20Genya/samira-genya.fantome"
+  },
+  "RF_Storage1/Part4/Samurai Akali - Classic/Samurai Akali Black - Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samurai Akali - Classic/Samurai Akali Black - Classic_[1.1.0].fantome",
+   "size": 11564453,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samurai%20Akali%20-%20Classic/Samurai%20Akali%20Black%20-%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Samurai Akali - Classic/Samurai Akali Green - Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samurai Akali - Classic/Samurai Akali Green - Classic_[1.1.0].fantome",
+   "size": 11593916,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samurai%20Akali%20-%20Classic/Samurai%20Akali%20Green%20-%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Samurai Akali - Classic/Samurai Akali Red - Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samurai Akali - Classic/Samurai Akali Red - Classic_[1.1.0].fantome",
+   "size": 11600624,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samurai%20Akali%20-%20Classic/Samurai%20Akali%20Red%20-%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Samurai Akali - Classic/samurai-akali-black-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samurai Akali - Classic/samurai-akali-black-classic.fantome",
+   "size": 11564453,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samurai%20Akali%20-%20Classic/samurai-akali-black-classic.fantome"
+  },
+  "RF_Storage1/Part4/Samurai Akali - Classic/samurai-akali-green-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samurai Akali - Classic/samurai-akali-green-classic.fantome",
+   "size": 11593916,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samurai%20Akali%20-%20Classic/samurai-akali-green-classic.fantome"
+  },
+  "RF_Storage1/Part4/Samurai Akali - Classic/samurai-akali-red-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Samurai Akali - Classic/samurai-akali-red-classic.fantome",
+   "size": 11600624,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Samurai%20Akali%20-%20Classic/samurai-akali-red-classic.fantome"
+  },
+  "RF_Storage1/Part4/San Francisco font (Iphone font)/sf-font.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/San Francisco font (Iphone font)/sf-font.fantome",
+   "size": 84908,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/San%20Francisco%20font%20(Iphone%20font)/sf-font.fantome"
+  },
+  "RF_Storage1/Part4/Sandrone Locke/sandrone-locke-v1-0-0-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sandrone Locke/sandrone-locke-v1-0-0-by-rorotea.fantome",
+   "size": 14633302,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sandrone%20Locke/sandrone-locke-v1-0-0-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part4/Sandrone Locke/sandrone-locke-v1-0-1-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sandrone Locke/sandrone-locke-v1-0-1-by-rorotea.fantome",
+   "size": 4921695,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sandrone%20Locke/sandrone-locke-v1-0-1-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part4/Sans Blitzcrank - Classic & Modern/Sans Blitzcrank - Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sans Blitzcrank - Classic & Modern/Sans Blitzcrank - Classic_[1.1.0].fantome",
+   "size": 24025900,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sans%20Blitzcrank%20-%20Classic%20%26%20Modern/Sans%20Blitzcrank%20-%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Sans Blitzcrank - Classic & Modern/sans-blitzcrank-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sans Blitzcrank - Classic & Modern/sans-blitzcrank-classic.fantome",
+   "size": 24025900,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sans%20Blitzcrank%20-%20Classic%20%26%20Modern/sans-blitzcrank-classic.fantome"
+  },
+  "RF_Storage1/Part4/Sasuke Uchiha Nasus/sasuke-uchiha-nasus_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sasuke Uchiha Nasus/sasuke-uchiha-nasus_large_file.txt",
+   "size": 320,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sasuke%20Uchiha%20Nasus/sasuke-uchiha-nasus_large_file.txt"
+  },
+  "RF_Storage1/Part4/Sayu Veigar/sayu-veigar-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sayu Veigar/sayu-veigar-1-0-0.fantome",
+   "size": 7506415,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sayu%20Veigar/sayu-veigar-1-0-0.fantome"
+  },
+  "RF_Storage1/Part4/Sci-Fi Kassadin/sci-fi-kassadin-black.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sci-Fi Kassadin/sci-fi-kassadin-black.fantome",
+   "size": 9417615,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sci-Fi%20Kassadin/sci-fi-kassadin-black.fantome"
+  },
+  "RF_Storage1/Part4/Sci-Fi Kassadin/sci-fi-kassadin-blue-black.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sci-Fi Kassadin/sci-fi-kassadin-blue-black.fantome",
+   "size": 9837728,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sci-Fi%20Kassadin/sci-fi-kassadin-blue-black.fantome"
+  },
+  "RF_Storage1/Part4/Sci-Fi Kassadin/sci-fi-kassadin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sci-Fi Kassadin/sci-fi-kassadin.fantome",
+   "size": 10023812,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sci-Fi%20Kassadin/sci-fi-kassadin.fantome"
+  },
+  "RF_Storage1/Part4/Scorpion Blitzcrank/scorpion-blitzcrank.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Scorpion Blitzcrank/scorpion-blitzcrank.fantome",
+   "size": 8291113,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Scorpion%20Blitzcrank/scorpion-blitzcrank.fantome"
+  },
+  "RF_Storage1/Part4/Scorpion Lee Sin/scorpion-lee-sin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Scorpion Lee Sin/scorpion-lee-sin.fantome",
+   "size": 5966483,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Scorpion%20Lee%20Sin/scorpion-lee-sin.fantome"
+  },
+  "RF_Storage1/Part4/Season 10 old items/Season 10 icons_[1.2.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Season 10 old items/Season 10 icons_[1.2.0].fantome",
+   "size": 3428073,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Season%2010%20old%20items/Season%2010%20icons_%5B1.2.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Season 10 old items/season-10-icons.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Season 10 old items/season-10-icons.fantome",
+   "size": 3454652,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Season%2010%20old%20items/season-10-icons.fantome"
+  },
+  "RF_Storage1/Part4/Season 10 old items/season-10-items-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Season 10 old items/season-10-items-1-0-0.fantome",
+   "size": 6686222,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Season%2010%20old%20items/season-10-items-1-0-0.fantome"
+  },
+  "RF_Storage1/Part4/Season 10 old items/season-10-items-1-4-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Season 10 old items/season-10-items-1-4-0.fantome",
+   "size": 5954679,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Season%2010%20old%20items/season-10-items-1-4-0.fantome"
+  },
+  "RF_Storage1/Part4/Season 10 old items/season-10-items_1.0.0_[1.5.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Season 10 old items/season-10-items_1.0.0_[1.5.0].fantome",
+   "size": 6686222,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Season%2010%20old%20items/season-10-items_1.0.0_%5B1.5.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Seina Aatrox (Stella Sora)/Seina Aatrox  by ascilia_[1.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Seina Aatrox (Stella Sora)/Seina Aatrox  by ascilia_[1.0.0].fantome",
+   "size": 12705490,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Seina%20Aatrox%20(Stella%20Sora)/Seina%20Aatrox%20%20by%20ascilia_%5B1.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Seina Aatrox (Stella Sora)/seina-aatrox-by-ascilia.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Seina Aatrox (Stella Sora)/seina-aatrox-by-ascilia.fantome",
+   "size": 33355202,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Seina%20Aatrox%20(Stella%20Sora)/seina-aatrox-by-ascilia.fantome"
+  },
+  "RF_Storage1/Part4/Sentinel Graves Chroma VFX/sentinel-graves-chromas.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sentinel Graves Chroma VFX/sentinel-graves-chromas.fantome",
+   "size": 11627238,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sentinel%20Graves%20Chroma%20VFX/sentinel-graves-chromas.fantome"
+  },
+  "RF_Storage1/Part4/Seraphine Uta/seraphine-uta.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Seraphine Uta/seraphine-uta.fantome",
+   "size": 32246041,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Seraphine%20Uta/seraphine-uta.fantome"
+  },
+  "RF_Storage1/Part4/Set (Smite) - Zaahen/zaahen-set.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Set (Smite) - Zaahen/zaahen-set.fantome",
+   "size": 13291786,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Set%20(Smite)%20-%20Zaahen/zaahen-set.fantome"
+  },
+  "RF_Storage1/Part4/Sett Attack Titan/sett-attack-titan.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sett Attack Titan/sett-attack-titan.fantome",
+   "size": 31730989,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sett%20Attack%20Titan/sett-attack-titan.fantome"
+  },
+  "RF_Storage1/Part4/Sett Female Titan/sett-female-titan.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sett Female Titan/sett-female-titan.fantome",
+   "size": 11179611,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sett%20Female%20Titan/sett-female-titan.fantome"
+  },
+  "RF_Storage1/Part4/Sexy Patrick Camille/patrick-star-camille-1-0-0-valfren.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sexy Patrick Camille/patrick-star-camille-1-0-0-valfren.fantome",
+   "size": 12309881,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sexy%20Patrick%20Camille/patrick-star-camille-1-0-0-valfren.fantome"
+  },
+  "RF_Storage1/Part4/Shaco Twice/shaco-twice.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Shaco Twice/shaco-twice.fantome",
+   "size": 8095280,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Shaco%20Twice/shaco-twice.fantome"
+  },
+  "RF_Storage1/Part4/Shaco Zora/shaco-zora.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Shaco Zora/shaco-zora.fantome",
+   "size": 7435901,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Shaco%20Zora/shaco-zora.fantome"
+  },
+  "RF_Storage1/Part4/Shrek Alistar - Classic & Modern/shrek-alistar-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Shrek Alistar - Classic & Modern/shrek-alistar-classic.fantome",
+   "size": 13040583,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Shrek%20Alistar%20-%20Classic%20%26%20Modern/shrek-alistar-classic.fantome"
+  },
+  "RF_Storage1/Part4/Silhouette Zed/silhouette-zed-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Silhouette Zed/silhouette-zed-v1-0-0-by-aryas-demise.fantome",
+   "size": 1168328,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Silhouette%20Zed/silhouette-zed-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part4/Silver Typhoon  Storm Dragon Lee Sin/silver-typhoon-storm-dragon.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Silver Typhoon  Storm Dragon Lee Sin/silver-typhoon-storm-dragon.fantome",
+   "size": 4800818,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Silver%20Typhoon%20%20Storm%20Dragon%20Lee%20Sin/silver-typhoon-storm-dragon.fantome"
+  },
+  "RF_Storage1/Part4/Sion Colossal Titan/sion-colossal-titan.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sion Colossal Titan/sion-colossal-titan.fantome",
+   "size": 34632508,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sion%20Colossal%20Titan/sion-colossal-titan.fantome"
+  },
+  "RF_Storage1/Part4/Slave Knight Gael Yorick/Slop-Knight-Gael-Yorick-v1.1.3_[1.1.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Slave Knight Gael Yorick/Slop-Knight-Gael-Yorick-v1.1.3_[1.1.2].fantome",
+   "size": 8902871,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Slave%20Knight%20Gael%20Yorick/Slop-Knight-Gael-Yorick-v1.1.3_%5B1.1.2%5D.fantome"
+  },
+  "RF_Storage1/Part4/Slave Knight Gael Yorick/Yorick-Gael-VO-FirstMove-v1.3.0_[1.1.3].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Slave Knight Gael Yorick/Yorick-Gael-VO-FirstMove-v1.3.0_[1.1.3].fantome",
+   "size": 16400670,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Slave%20Knight%20Gael%20Yorick/Yorick-Gael-VO-FirstMove-v1.3.0_%5B1.1.3%5D.fantome"
+  },
+  "RF_Storage1/Part4/Slave Knight Gael Yorick/gael.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Slave Knight Gael Yorick/gael.fantome",
+   "size": 10503117,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Slave%20Knight%20Gael%20Yorick/gael.fantome"
+  },
+  "RF_Storage1/Part4/Slave Knight Gael Yorick/slop-knight-gael-yorick-v1-1-3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Slave Knight Gael Yorick/slop-knight-gael-yorick-v1-1-3.fantome",
+   "size": 8902871,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Slave%20Knight%20Gael%20Yorick/slop-knight-gael-yorick-v1-1-3.fantome"
+  },
+  "RF_Storage1/Part4/Slave Knight Gael Yorick/yorick-gael-vo-first-move-v1-3-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Slave Knight Gael Yorick/yorick-gael-vo-first-move-v1-3-0.fantome",
+   "size": 16400670,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Slave%20Knight%20Gael%20Yorick/yorick-gael-vo-first-move-v1-3-0.fantome"
+  },
+  "RF_Storage1/Part4/Smart Falcon Seraphine from Uma Musume Pretty Derby/seraphine-smart-falcon-from-uma-musume-1-0-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Smart Falcon Seraphine from Uma Musume Pretty Derby/seraphine-smart-falcon-from-uma-musume-1-0-0_large_file.txt",
+   "size": 427,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Smart%20Falcon%20Seraphine%20from%20Uma%20Musume%20Pretty%20Derby/seraphine-smart-falcon-from-uma-musume-1-0-0_large_file.txt"
+  },
+  "RF_Storage1/Part4/Smite’s Loki Shaco - Classic & Modern/smites-loki-shaco.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Smite’s Loki Shaco - Classic & Modern/smites-loki-shaco.fantome",
+   "size": 36836525,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Smite%E2%80%99s%20Loki%20Shaco%20-%20Classic%20%26%20Modern/smites-loki-shaco.fantome"
+  },
+  "RF_Storage1/Part4/Smolder - Magic n' Mayhem/magic-and-mayhem-smolder-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Smolder - Magic n' Mayhem/magic-and-mayhem-smolder-v1-0-0-by-aryas-demise.fantome",
+   "size": 8814568,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Smolder%20-%20Magic%20n'%20Mayhem/magic-and-mayhem-smolder-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part4/Snoop Dogg Nasus - Classic & Modern/Snoop Dogg Nasus - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Snoop Dogg Nasus - Classic & Modern/Snoop Dogg Nasus - Classic.fantome",
+   "size": 28149673,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Snoop%20Dogg%20Nasus%20-%20Classic%20%26%20Modern/Snoop%20Dogg%20Nasus%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/Snoop Dogg Nasus - Classic & Modern/SnoopDoggNasus.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Snoop Dogg Nasus - Classic & Modern/SnoopDoggNasus.fantome",
+   "size": 21008361,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Snoop%20Dogg%20Nasus%20-%20Classic%20%26%20Modern/SnoopDoggNasus.fantome"
+  },
+  "RF_Storage1/Part4/Snoop Dogg Nasus - Classic/snoop-dogg-nasus.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Snoop Dogg Nasus - Classic/snoop-dogg-nasus.fantome",
+   "size": 21008361,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Snoop%20Dogg%20Nasus%20-%20Classic/snoop-dogg-nasus.fantome"
+  },
+  "RF_Storage1/Part4/SnowStorm Janna - Classic/SnowStorm Janna - Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/SnowStorm Janna - Classic/SnowStorm Janna - Classic_[1.1.0].fantome",
+   "size": 9189492,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/SnowStorm%20Janna%20-%20Classic/SnowStorm%20Janna%20-%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/SnowStorm Janna - Classic/snow-storm-janna-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/SnowStorm Janna - Classic/snow-storm-janna-classic.fantome",
+   "size": 9189492,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/SnowStorm%20Janna%20-%20Classic/snow-storm-janna-classic.fantome"
+  },
+  "RF_Storage1/Part4/Soldier 76 Graves - Classic/Soldier 76 Graves - Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soldier 76 Graves - Classic/Soldier 76 Graves - Classic_[1.1.0].fantome",
+   "size": 10740867,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soldier%2076%20Graves%20-%20Classic/Soldier%2076%20Graves%20-%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Soldier 76 Graves - Classic/soldier-76-graves-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soldier 76 Graves - Classic/soldier-76-graves-classic.fantome",
+   "size": 10740867,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soldier%2076%20Graves%20-%20Classic/soldier-76-graves-classic.fantome"
+  },
+  "RF_Storage1/Part4/Soldier Boy Sett/sett-soldierboy-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soldier Boy Sett/sett-soldierboy-1-0-0.fantome",
+   "size": 19451462,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soldier%20Boy%20Sett/sett-soldierboy-1-0-0.fantome"
+  },
+  "RF_Storage1/Part4/Sonaphine/sonaphine-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sonaphine/sonaphine-1-0-0.fantome",
+   "size": 13843318,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sonaphine/sonaphine-1-0-0.fantome"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/leblanc-songbird-voice-v3-1-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/leblanc-songbird-voice-v3-1-1_large_file.txt",
+   "size": 365,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/leblanc-songbird-voice-v3-1-1_large_file.txt"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/leblanc-songbird-voice-v3-1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/leblanc-songbird-voice-v3-1_large_file.txt",
+   "size": 359,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/leblanc-songbird-voice-v3-1_large_file.txt"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/leblanc-songbird-voice-v3-2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/leblanc-songbird-voice-v3-2_large_file.txt",
+   "size": 359,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/leblanc-songbird-voice-v3-2_large_file.txt"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-blackwall-gala-collar-suspension-1-0-0-opus.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-blackwall-gala-collar-suspension-1-0-0-opus.fantome",
+   "size": 11961749,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-blackwall-gala-collar-suspension-1-0-0-opus.fantome"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-blackwall-gala-texture-repair.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-blackwall-gala-texture-repair.fantome",
+   "size": 11496355,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-blackwall-gala-texture-repair.fantome"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-icons-1-0-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-icons-1-0-0_large_file.txt",
+   "size": 344,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-icons-1-0-0_large_file.txt"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-icons-1-1-0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-icons-1-1-0_large_file.txt",
+   "size": 344,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-icons-1-1-0_large_file.txt"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-leblanc-2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-leblanc-2.fantome",
+   "size": 5149584,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-leblanc-2.fantome"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-leblanc-songbird-2077.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-leblanc-songbird-2077.fantome",
+   "size": 5149584,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-leblanc-songbird-2077.fantome"
+  },
+  "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-leblanc.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Song So Mi (SONGBIRD) Leblanc Skin/song-so-mi-leblanc.fantome",
+   "size": 5105626,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Song%20So%20Mi%20(SONGBIRD)%20Leblanc%20Skin/song-so-mi-leblanc.fantome"
+  },
+  "RF_Storage1/Part4/Sonic 2 Rammus - Classic & Modern/sonic-2-rammus-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sonic 2 Rammus - Classic & Modern/sonic-2-rammus-classic.fantome",
+   "size": 19975468,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sonic%202%20Rammus%20-%20Classic%20%26%20Modern/sonic-2-rammus-classic.fantome"
+  },
+  "RF_Storage1/Part4/Sonic Rammus/sonic-rammus-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sonic Rammus/sonic-rammus-1-0-0.fantome",
+   "size": 6462989,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sonic%20Rammus/sonic-rammus-1-0-0.fantome"
+  },
+  "RF_Storage1/Part4/Soraka Cecilia/soraka-cecilia.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soraka Cecilia/soraka-cecilia.fantome",
+   "size": 5787908,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soraka%20Cecilia/soraka-cecilia.fantome"
+  },
+  "RF_Storage1/Part4/Soul Fighter Evelynn chroma VFX/soul-fighter-evelynn-chroma-vfx-by-suriin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soul Fighter Evelynn chroma VFX/soul-fighter-evelynn-chroma-vfx-by-suriin.fantome",
+   "size": 23141906,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soul%20Fighter%20Evelynn%20chroma%20VFX/soul-fighter-evelynn-chroma-vfx-by-suriin.fantome"
+  },
+  "RF_Storage1/Part4/Soul Fighter Kalista/soul-fighter.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soul Fighter Kalista/soul-fighter.fantome",
+   "size": 2467874,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soul%20Fighter%20Kalista/soul-fighter.fantome"
+  },
+  "RF_Storage1/Part4/Soul Fighter Nilah/soul-fighter-nilah-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soul Fighter Nilah/soul-fighter-nilah-v1-0-0-by-aryas-demise.fantome",
+   "size": 13390928,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soul%20Fighter%20Nilah/soul-fighter-nilah-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part4/Soulhunter Jax - Classic & Modern/Soulhunter Jax - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soulhunter Jax - Classic & Modern/Soulhunter Jax - Classic.fantome",
+   "size": 29217697,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soulhunter%20Jax%20-%20Classic%20%26%20Modern/Soulhunter%20Jax%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/Soulstealer Mordekaiser - Classic/Soulstealer Mordekaiser - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soulstealer Mordekaiser - Classic/Soulstealer Mordekaiser - Classic.fantome",
+   "size": 11719177,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soulstealer%20Mordekaiser%20-%20Classic/Soulstealer%20Mordekaiser%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/Soy una gargolaaa/soy-una-gargola.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Soy una gargolaaa/soy-una-gargola.fantome",
+   "size": 1291271,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Soy%20una%20gargolaaa/soy-una-gargola.fantome"
+  },
+  "RF_Storage1/Part4/Space Groove Blitz & Crank - Space Gods/space-gods-groove-blitzcrank-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Space Groove Blitz & Crank - Space Gods/space-gods-groove-blitzcrank-v1-0-0-by-aryas-demise.fantome",
+   "size": 846451,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Space%20Groove%20Blitz%20%26%20Crank%20-%20Space%20Gods/space-gods-groove-blitzcrank-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part4/Space Groove Samira Chroma VFX/space-groove-samira-chroma-vfx_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Space Groove Samira Chroma VFX/space-groove-samira-chroma-vfx_1.0.0.fantome",
+   "size": 28352754,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Space%20Groove%20Samira%20Chroma%20VFX/space-groove-samira-chroma-vfx_1.0.0.fantome"
+  },
+  "RF_Storage1/Part4/Sparxie Briar/Sparxie Briar V1.0.0.modpkg": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sparxie Briar/Sparxie Briar V1.0.0.modpkg",
+   "size": 22329886,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sparxie%20Briar/Sparxie%20Briar%20V1.0.0.modpkg"
+  },
+  "RF_Storage1/Part4/Sparxie Mel/sparxie-mel-by-kassalich.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Sparxie Mel/sparxie-mel-by-kassalich.fantome",
+   "size": 19220703,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Sparxie%20Mel/sparxie-mel-by-kassalich.fantome"
+  },
+  "RF_Storage1/Part4/Spencer Sylas/spencer-sylas.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spencer Sylas/spencer-sylas.fantome",
+   "size": 903782,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spencer%20Sylas/spencer-sylas.fantome"
+  },
+  "RF_Storage1/Part4/Spider-Man Lee Sin - Classic League/spiderman-lee-sin-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spider-Man Lee Sin - Classic League/spiderman-lee-sin-classic.fantome",
+   "size": 24556146,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spider-Man%20Lee%20Sin%20-%20Classic%20League/spiderman-lee-sin-classic.fantome"
+  },
+  "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/Spider-Man LeeSin Classic_[1.1.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/Spider-Man LeeSin Classic_[1.1.0].fantome",
+   "size": 24569021,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spider-Man%20Lee%20Sin%20-%20Classic/Spider-Man%20LeeSin%20Classic_%5B1.1.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/Spiderman LeeSin Classic_[1.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/Spiderman LeeSin Classic_[1.0.0].fantome",
+   "size": 24556146,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spider-Man%20Lee%20Sin%20-%20Classic/Spiderman%20LeeSin%20Classic_%5B1.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/spider-man-lee-sin-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/spider-man-lee-sin-classic.fantome",
+   "size": 24569021,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spider-Man%20Lee%20Sin%20-%20Classic/spider-man-lee-sin-classic.fantome"
+  },
+  "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/spiderman-lee-sin-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spider-Man Lee Sin - Classic/spiderman-lee-sin-classic.fantome",
+   "size": 24556146,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spider-Man%20Lee%20Sin%20-%20Classic/spiderman-lee-sin-classic.fantome"
+  },
+  "RF_Storage1/Part4/Spider-Man Lee Sin - League Classic/spiderman-lee-sin-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spider-Man Lee Sin - League Classic/spiderman-lee-sin-classic.fantome",
+   "size": 24556146,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spider-Man%20Lee%20Sin%20-%20League%20Classic/spiderman-lee-sin-classic.fantome"
+  },
+  "RF_Storage1/Part4/Spiderman Amumu - Classic & Modern/spiderman-amumu-classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spiderman Amumu - Classic & Modern/spiderman-amumu-classic.fantome",
+   "size": 7105516,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spiderman%20Amumu%20-%20Classic%20%26%20Modern/spiderman-amumu-classic.fantome"
+  },
+  "RF_Storage1/Part4/Spirit Blossom Lillia Chroma VFX/Spirit Blossom Lillia Chroma VFX_[1.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spirit Blossom Lillia Chroma VFX/Spirit Blossom Lillia Chroma VFX_[1.0.0].fantome",
+   "size": 7178969,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spirit%20Blossom%20Lillia%20Chroma%20VFX/Spirit%20Blossom%20Lillia%20Chroma%20VFX_%5B1.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/Spirit Blossom Lillia Chroma VFX/spirit-blossom-lillia-chroma-vfx.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spirit Blossom Lillia Chroma VFX/spirit-blossom-lillia-chroma-vfx.fantome",
+   "size": 7178969,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spirit%20Blossom%20Lillia%20Chroma%20VFX/spirit-blossom-lillia-chroma-vfx.fantome"
+  },
+  "RF_Storage1/Part4/Spirit Blossom Rift/Spirit Blossom Rift_Main_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spirit Blossom Rift/Spirit Blossom Rift_Main_large_file.txt",
+   "size": 335,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spirit%20Blossom%20Rift/Spirit%20Blossom%20Rift_Main_large_file.txt"
+  },
+  "RF_Storage1/Part4/Spirit Blossom Rift/bloom-event-restore_0.1.3.modpkg": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spirit Blossom Rift/bloom-event-restore_0.1.3.modpkg",
+   "size": 336,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spirit%20Blossom%20Rift/bloom-event-restore_0.1.3.modpkg"
+  },
+  "RF_Storage1/Part4/Spirit Blossom Rift/spirit-blossom-rift-bloom-0-1-2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spirit Blossom Rift/spirit-blossom-rift-bloom-0-1-2_large_file.txt",
+   "size": 356,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spirit%20Blossom%20Rift/spirit-blossom-rift-bloom-0-1-2_large_file.txt"
+  },
+  "RF_Storage1/Part4/Spongebob Teemo - Classic/Spongebob Teemo - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Spongebob Teemo - Classic/Spongebob Teemo - Classic.fantome",
+   "size": 9156142,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Spongebob%20Teemo%20-%20Classic/Spongebob%20Teemo%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/Squidward Shaco/squidward-shaco.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Squidward Shaco/squidward-shaco.fantome",
+   "size": 331717,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Squidward%20Shaco/squidward-shaco.fantome"
+  },
+  "RF_Storage1/Part4/Star Guardian Orianna - Chroma VFX/orianna-star-guardian-chroma-vfx-v1-0-0-by-1gem1rachel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Star Guardian Orianna - Chroma VFX/orianna-star-guardian-chroma-vfx-v1-0-0-by-1gem1rachel.fantome",
+   "size": 19244133,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Star%20Guardian%20Orianna%20-%20Chroma%20VFX/orianna-star-guardian-chroma-vfx-v1-0-0-by-1gem1rachel.fantome"
+  },
+  "RF_Storage1/Part4/Star Guardian Orianna - Chroma VFX/orianna-star-guardian-chroma-vfx.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Star Guardian Orianna - Chroma VFX/orianna-star-guardian-chroma-vfx.fantome",
+   "size": 12402752,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Star%20Guardian%20Orianna%20-%20Chroma%20VFX/orianna-star-guardian-chroma-vfx.fantome"
+  },
+  "RF_Storage1/Part4/Star Guardian Seraphine FIX/star-guardian-seraphine-fix-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Star Guardian Seraphine FIX/star-guardian-seraphine-fix-1-0-0.fantome",
+   "size": 22937691,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Star%20Guardian%20Seraphine%20FIX/star-guardian-seraphine-fix-1-0-0.fantome"
+  },
+  "RF_Storage1/Part4/Star Guardian Seraphine FIX/star-guardian-seraphine-fix-1-1-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Star Guardian Seraphine FIX/star-guardian-seraphine-fix-1-1-0.fantome",
+   "size": 23358244,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Star%20Guardian%20Seraphine%20FIX/star-guardian-seraphine-fix-1-1-0.fantome"
+  },
+  "RF_Storage1/Part4/Star Guardian Seraphine FIX/star-guardian-seraphine-fix_2.0.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Star Guardian Seraphine FIX/star-guardian-seraphine-fix_2.0.0_large_file.txt",
+   "size": 370,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Star%20Guardian%20Seraphine%20FIX/star-guardian-seraphine-fix_2.0.0_large_file.txt"
+  },
+  "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Caitlyn - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Caitlyn - Classic.fantome",
+   "size": 11217173,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/StarCraft%20Ghost%20Caitlyn%20-%20Classic/Starcraft%20Ghost%20Caitlyn%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Green Caitlyn - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Green Caitlyn - Classic.fantome",
+   "size": 11705479,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/StarCraft%20Ghost%20Caitlyn%20-%20Classic/Starcraft%20Ghost%20Green%20Caitlyn%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Red Caitlyn - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Red Caitlyn - Classic.fantome",
+   "size": 11738449,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/StarCraft%20Ghost%20Caitlyn%20-%20Classic/Starcraft%20Ghost%20Red%20Caitlyn%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Tan Caitlyn - Classic.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/StarCraft Ghost Caitlyn - Classic/Starcraft Ghost Tan Caitlyn - Classic.fantome",
+   "size": 11441195,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/StarCraft%20Ghost%20Caitlyn%20-%20Classic/Starcraft%20Ghost%20Tan%20Caitlyn%20-%20Classic.fantome"
+  },
+  "RF_Storage1/Part4/Stargazer Fate - Wild Rift/wild-rift-stargazer-twisted-fate.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Stargazer Fate - Wild Rift/wild-rift-stargazer-twisted-fate.fantome",
+   "size": 1651490,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Stargazer%20Fate%20-%20Wild%20Rift/wild-rift-stargazer-twisted-fate.fantome"
+  },
+  "RF_Storage1/Part4/Stargazer Jax - Space Gods/stargazer-jax-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Stargazer Jax - Space Gods/stargazer-jax-v1-0-0-by-aryas-demise.fantome",
+   "size": 465627,
+   "first_seen": "2026-12-29T20:19:16.439Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Stargazer%20Jax%20-%20Space%20Gods/stargazer-jax-v1-0-0-by-aryas-demise.fantome"
   }
  },
  "images": {
