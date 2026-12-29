@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-29T10:00:12.969Z",
+ "updated_at": "2026-12-29T10:03:31.145Z",
  "repo_bytes": {
-  "autrex-mods-1": 12619832466
+  "autrex-mods-1": 13908457119
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -11679,6 +11679,1658 @@
    "first_seen": "2026-12-29T09:55:21.821Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20WhatsApp%20V1.5/malphite-whats-app-v1-4-2_1.4.2_%5B1.4.2%5D.fantome"
+  },
+  "RF_Storage1/Part1/Malphite WhatsApp V1.5/malphite-whats-app-v1-4-2_1.5.0_[1.5.0].fantome": {
+   "size": 47866573,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Malphite%20WhatsApp%20V1.5/malphite-whats-app-v1-4-2_1.5.0_%5B1.5.0%5D.fantome",
+   "first_seen": "2026-12-29T10:00:17.607Z"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/Yuumi Maxwell V7.0.0 by Snorr.fantome": {
+   "size": 46958666,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Maxwell%20Yuumi/Yuumi%20Maxwell%20V7.0.0%20by%20Snorr.fantome",
+   "first_seen": "2026-12-29T10:00:18.666Z"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_5.2.1.zip": {
+   "size": 46958666,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Maxwell%20Yuumi/maxwell-yuumi_5.2.1.zip",
+   "first_seen": "2026-12-29T10:00:19.404Z"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_5.2.2.fantome": {
+   "size": 45735169,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Maxwell%20Yuumi/maxwell-yuumi_5.2.2.fantome",
+   "first_seen": "2026-12-29T10:00:19.404Z"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_5.3.0.fantome": {
+   "size": 47625220,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Maxwell%20Yuumi/maxwell-yuumi_5.3.0.fantome",
+   "first_seen": "2026-12-29T10:00:19.404Z"
+  },
+  "RF_Storage1/Part1/Metin2  Yasuo/metin2-yasuo-2-0-0.fantome": {
+   "size": 46622789,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Metin2%20%20Yasuo/metin2-yasuo-2-0-0.fantome",
+   "first_seen": "2026-12-29T10:00:20.286Z"
+  },
+  "RF_Storage1/Part1/Minato Talon/minato-talon-1-0-by-matthilobo.fantome": {
+   "size": 51943677,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Minato%20Talon/minato-talon-1-0-by-matthilobo.fantome",
+   "first_seen": "2026-12-29T10:00:21.647Z"
+  },
+  "RF_Storage1/Part1/Minecrft BGM Updated/minecrft-bgm-updated_1.0.0.fantome": {
+   "size": 46167775,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Minecrft%20BGM%20Updated/minecrft-bgm-updated_1.0.0.fantome",
+   "first_seen": "2026-12-29T10:00:22.462Z"
+  },
+  "RF_Storage1/Part1/Minecrft BGM Updated/minecrft-bgm-updated_15.17.0.fantome": {
+   "size": 47149656,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Minecrft%20BGM%20Updated/minecrft-bgm-updated_15.17.0.fantome",
+   "first_seen": "2026-12-29T10:00:22.462Z"
+  },
+  "RF_Storage1/Part1/Minecrft BGM Updated/minecrft-bgm-updated_15.23.0.fantome": {
+   "size": 47144992,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Minecrft%20BGM%20Updated/minecrft-bgm-updated_15.23.0.fantome",
+   "first_seen": "2026-12-29T10:00:23.086Z"
+  },
+  "RF_Storage1/Part1/Minecrft BGM Updated/minecrft-bgm-updated_16.1.0.fantome": {
+   "size": 47145062,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Minecrft%20BGM%20Updated/minecrft-bgm-updated_16.1.0.fantome",
+   "first_seen": "2026-12-29T10:00:23.086Z"
+  },
+  "RF_Storage1/Part1/Mythmaker Zoe/mythmaker-zoe_2025.1.0.fantome": {
+   "size": 43591495,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/Mythmaker%20Zoe/mythmaker-zoe_2025.1.0.fantome",
+   "first_seen": "2026-12-29T10:00:24.844Z"
+  },
+  "RF_Storage1/Part1/NIKKE BGM/goddess-of-victory-nikke-bgm-by-aurecueil.fantome": {
+   "size": 40838141,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/NIKKE%20BGM/goddess-of-victory-nikke-bgm-by-aurecueil.fantome",
+   "first_seen": "2026-12-29T10:00:24.844Z"
+  },
+  "RF_Storage1/Part1/NIKKE BGM/nikke-bgm_1.0.0.fantome": {
+   "size": 38251365,
+   "too_large": true,
+   "source_url": "https://raw.githubusercontent.com/MelancholySlime/RuneForge-Mod-Storage/main/RF_Storage1/Part1/NIKKE%20BGM/nikke-bgm_1.0.0.fantome",
+   "first_seen": "2026-12-29T10:00:24.844Z"
+  },
+  "RF_Storage1/Part1/Malphite WhatsApp V1.5/malphite-whats-app-v1-4_1.4.0_[1.4.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite WhatsApp V1.5/malphite-whats-app-v1-4_1.4.0_[1.4.0].fantome",
+   "size": 17727534,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20WhatsApp%20V1.5/malphite-whats-app-v1-4_1.4.0_%5B1.4.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/crawlphite-as-freddy-v4-0-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/crawlphite-as-freddy-v4-0-0-by-ceerel.fantome",
+   "size": 21417593,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/crawlphite-as-freddy-v4-0-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/freddy-malphite-v5-0-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/freddy-malphite-v5-0-0-by-ceerel.fantome",
+   "size": 8049174,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/freddy-malphite-v5-0-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-4-1-1-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-4-1-1-by-ceerel.fantome",
+   "size": 21398599,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-4-1-1-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v1-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v1-0-by-ceerel.fantome",
+   "size": 2071634,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v1-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v1-1-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v1-1-by-ceerel.fantome",
+   "size": 2079810,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v1-1-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v2-0-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v2-0-0-by-ceerel.fantome",
+   "size": 2092108,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v2-0-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v2-1-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v2-1-0-by-ceerel.fantome",
+   "size": 1997642,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v2-1-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v3-0-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v3-0-0-by-ceerel.fantome",
+   "size": 1997603,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v3-0-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v3-1-1-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v3-1-1-by-ceerel.fantome",
+   "size": 2632111,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v3-1-1-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v3-1by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malphite as Freddy fazbear(crawlphite)/malphite-as-freddy-v3-1by-ceerel.fantome",
+   "size": 1997951,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malphite%20as%20Freddy%20fazbear(crawlphite)/malphite-as-freddy-v3-1by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.1.0.fantome",
+   "size": 4443089,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malum%20Caedo%20(Samira)/malum-caedo-samira_2.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.7.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.7.0.fantome",
+   "size": 24511801,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malum%20Caedo%20(Samira)/malum-caedo-samira_2.7.0.fantome"
+  },
+  "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.7.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.7.1.fantome",
+   "size": 24583619,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malum%20Caedo%20(Samira)/malum-caedo-samira_2.7.1.fantome"
+  },
+  "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.7.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo-samira_2.7.2.fantome",
+   "size": 29248222,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malum%20Caedo%20(Samira)/malum-caedo-samira_2.7.2.fantome"
+  },
+  "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malum Caedo (Samira)/malum-caedo.fantome",
+   "size": 24972436,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malum%20Caedo%20(Samira)/malum-caedo.fantome"
+  },
+  "RF_Storage1/Part1/Malzahar straw sucking ult/malzahar-straw-sucking-ult-v1-0-0-by-ceerel.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Malzahar straw sucking ult/malzahar-straw-sucking-ult-v1-0-0-by-ceerel.fantome",
+   "size": 2548480,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Malzahar%20straw%20sucking%20ult/malzahar-straw-sucking-ult-v1-0-0-by-ceerel.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.10.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.10.0].fantome",
+   "size": 3399446,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer%20by%20TheKillerey_%5B16.10.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.14.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.14.0].fantome",
+   "size": 2186124,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer%20by%20TheKillerey_%5B16.14.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.17.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.17.0].fantome",
+   "size": 2193877,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer%20by%20TheKillerey_%5B16.17.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.7.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.7.1].fantome",
+   "size": 3494079,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer%20by%20TheKillerey_%5B16.7.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.8.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.8.0].fantome",
+   "size": 3484917,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer%20by%20TheKillerey_%5B16.8.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.9.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer by TheKillerey_[16.9.0].fantome",
+   "size": 3480409,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer%20by%20TheKillerey_%5B16.9.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/Map Forcer_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/Map Forcer_Main.fantome",
+   "size": 2089148,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/Map%20Forcer_Main.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_16.21.0_[16.20.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_16.21.0_[16.20.1].fantome",
+   "size": 2089148,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_16.21.0_%5B16.20.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_16.22.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_16.22.0.fantome",
+   "size": 1631589,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_16.22.0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_16.23.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_16.23.0.fantome",
+   "size": 1712206,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_16.23.0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_16.23.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_16.23.1.fantome",
+   "size": 1712281,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_16.23.1.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_16.23.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_16.23.2.fantome",
+   "size": 1712346,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_16.23.2.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_NormalMinions_16.23.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_NormalMinions_16.23.0.fantome",
+   "size": 1640417,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_NormalMinions_16.23.0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/MapForcer_NormalUnits_16.23.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/MapForcer_NormalUnits_16.23.0.fantome",
+   "size": 1655945,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/MapForcer_NormalUnits_16.23.0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer-16-19-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer-16-19-0.fantome",
+   "size": 2139298,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer-16-19-0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer-16-20-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer-16-20-0.fantome",
+   "size": 2136137,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer-16-20-0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer-16-21-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer-16-21-0.fantome",
+   "size": 2089148,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer-16-21-0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer-by-the-killerey.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer-by-the-killerey.fantome",
+   "size": 2914056,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer-by-the-killerey.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer_15.23.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer_15.23.1.fantome",
+   "size": 1185544,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer_15.23.1.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer_15.23.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer_15.23.2.fantome",
+   "size": 627342,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer_15.23.2.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer_15.23.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer_15.23.3.fantome",
+   "size": 1597787,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer_15.23.3.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer_15.24.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer_15.24.0.fantome",
+   "size": 1597306,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer_15.24.0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/map-forcer_16.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/map-forcer_16.1.0.fantome",
+   "size": 3478071,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/map-forcer_16.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Map Forcer/mapforcer-16-4-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Map Forcer/mapforcer-16-4-0.fantome",
+   "size": 668432,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Map%20Forcer/mapforcer-16-4-0.fantome"
+  },
+  "RF_Storage1/Part1/Marauder Kalista - Ashen Knight Chroma/marauder-kalista-ashen-knight-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marauder Kalista - Ashen Knight Chroma/marauder-kalista-ashen-knight-chroma_1.0.0.fantome",
+   "size": 9276573,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marauder%20Kalista%20-%20Ashen%20Knight%20Chroma/marauder-kalista-ashen-knight-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Margeaphine (Seraphine) w Voice!/margeaphine-v1-by-beyonce.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Margeaphine (Seraphine) w Voice!/margeaphine-v1-by-beyonce.fantome",
+   "size": 1040188,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Margeaphine%20(Seraphine)%20w%20Voice!/margeaphine-v1-by-beyonce.fantome"
+  },
+  "RF_Storage1/Part1/Margeaphine (Seraphine) w Voice!/margeaphine-v2-by-beyonce.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Margeaphine (Seraphine) w Voice!/margeaphine-v2-by-beyonce.fantome",
+   "size": 3910797,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Margeaphine%20(Seraphine)%20w%20Voice!/margeaphine-v2-by-beyonce.fantome"
+  },
+  "RF_Storage1/Part1/Marine Graves/marine-graves-v1-1-0-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marine Graves/marine-graves-v1-1-0-by-rorotea.fantome",
+   "size": 1674210,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marine%20Graves/marine-graves-v1-1-0-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part1/Marine Graves/marine-graves-v1-1-1-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marine Graves/marine-graves-v1-1-1-by-rorotea.fantome",
+   "size": 8770235,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marine%20Graves/marine-graves-v1-1-1-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part1/Marine Graves/marine-graves_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marine Graves/marine-graves_1.0.1.fantome",
+   "size": 1819194,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marine%20Graves/marine-graves_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Marisa Lux/marisa-lux-v1-0-2-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marisa Lux/marisa-lux-v1-0-2-by-rorotea.fantome",
+   "size": 3641817,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marisa%20Lux/marisa-lux-v1-0-2-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part1/Marisa Lux/marisa-lux-v1-1-0-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marisa Lux/marisa-lux-v1-1-0-by-rorotea.fantome",
+   "size": 7137414,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marisa%20Lux/marisa-lux-v1-1-0-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part1/Marisa Lux/marisa-lux-v1-1-1-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marisa Lux/marisa-lux-v1-1-1-by-rorotea.fantome",
+   "size": 7070835,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marisa%20Lux/marisa-lux-v1-1-1-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part1/Marisa Lux/marisa-lux_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marisa Lux/marisa-lux_1.0.1.fantome",
+   "size": 2799098,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marisa%20Lux/marisa-lux_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Marnie Gwen/Marnie Gwen V2.1 by sleepydama.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marnie Gwen/Marnie Gwen V2.1 by sleepydama.fantome",
+   "size": 1768610,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marnie%20Gwen/Marnie%20Gwen%20V2.1%20by%20sleepydama.fantome"
+  },
+  "RF_Storage1/Part1/Marnie Gwen/marnie-gwen-v2-2-by-sleepydama.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Marnie Gwen/marnie-gwen-v2-2-by-sleepydama.fantome",
+   "size": 9537675,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Marnie%20Gwen/marnie-gwen-v2-2-by-sleepydama.fantome"
+  },
+  "RF_Storage1/Part1/Masked Justice Jarvan IV/masked-justice-jarvan-iv-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Masked Justice Jarvan IV/masked-justice-jarvan-iv-v1-0-0-by-aryas-demise.fantome",
+   "size": 324951,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Masked%20Justice%20Jarvan%20IV/masked-justice-jarvan-iv-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part1/Masked Justice Jarvan IV/masked-justice-jarvan-iv.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Masked Justice Jarvan IV/masked-justice-jarvan-iv.fantome",
+   "size": 324894,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Masked%20Justice%20Jarvan%20IV/masked-justice-jarvan-iv.fantome"
+  },
+  "RF_Storage1/Part1/Masked Justice Karma/masked-justice-karma-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Masked Justice Karma/masked-justice-karma-v1-0-0-by-aryas-demise.fantome",
+   "size": 399414,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Masked%20Justice%20Karma/masked-justice-karma-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part1/Maskless Blood Moon Diana/maskless-diana-v1-0-0-by-aryas-demise.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Maskless Blood Moon Diana/maskless-diana-v1-0-0-by-aryas-demise.fantome",
+   "size": 379076,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Maskless%20Blood%20Moon%20Diana/maskless-diana-v1-0-0-by-aryas-demise.fantome"
+  },
+  "RF_Storage1/Part1/Master Yi Inkshadow prestige/master-yi-inkshadow-prestige-gold-and-white_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Master Yi Inkshadow prestige/master-yi-inkshadow-prestige-gold-and-white_1.0.0.fantome",
+   "size": 4307368,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Master%20Yi%20Inkshadow%20prestige/master-yi-inkshadow-prestige-gold-and-white_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_6.0.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_6.0.0_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Maxwell%20Yuumi/maxwell-yuumi_6.0.0_large_file.txt"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_6.0.1_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Maxwell Yuumi/maxwell-yuumi_6.0.1_large_file.txt",
+   "size": 314,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Maxwell%20Yuumi/maxwell-yuumi_6.0.1_large_file.txt"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/yuumi-maxwell-v7-0-0-by-snorr_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Maxwell Yuumi/yuumi-maxwell-v7-0-0-by-snorr_large_file.txt",
+   "size": 344,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Maxwell%20Yuumi/yuumi-maxwell-v7-0-0-by-snorr_large_file.txt"
+  },
+  "RF_Storage1/Part1/Maxwell Yuumi/yuumi-maxwell-v7-0-1-by-snorr_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Maxwell Yuumi/yuumi-maxwell-v7-0-1-by-snorr_large_file.txt",
+   "size": 344,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Maxwell%20Yuumi/yuumi-maxwell-v7-0-1-by-snorr_large_file.txt"
+  },
+  "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/Zoe Mayano Top Gun from Uma Musume V1.0 by davex_[1.2.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/Zoe Mayano Top Gun from Uma Musume V1.0 by davex_[1.2.1].fantome",
+   "size": 18399173,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mayano%20Top%20Gun%20Zoe%20from%20Uma%20Musume%20Pretty%20Derby/Zoe%20Mayano%20Top%20Gun%20from%20Uma%20Musume%20V1.0%20by%20davex_%5B1.2.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/mayano-top-gun-zoe-from-uma-musume-pretty-derby_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/mayano-top-gun-zoe-from-uma-musume-pretty-derby_1.0.0.fantome",
+   "size": 25665709,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mayano%20Top%20Gun%20Zoe%20from%20Uma%20Musume%20Pretty%20Derby/mayano-top-gun-zoe-from-uma-musume-pretty-derby_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/top-gun-from-uma-musume-zoe-v1-0-by-davex-nosummoners.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/top-gun-from-uma-musume-zoe-v1-0-by-davex-nosummoners.fantome",
+   "size": 17983672,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mayano%20Top%20Gun%20Zoe%20from%20Uma%20Musume%20Pretty%20Derby/top-gun-from-uma-musume-zoe-v1-0-by-davex-nosummoners.fantome"
+  },
+  "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/zoe-mayano-top-gun-from-uma-musume-v1-0-by-davex.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mayano Top Gun Zoe from Uma Musume Pretty Derby/zoe-mayano-top-gun-from-uma-musume-v1-0-by-davex.fantome",
+   "size": 18399173,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mayano%20Top%20Gun%20Zoe%20from%20Uma%20Musume%20Pretty%20Derby/zoe-mayano-top-gun-from-uma-musume-v1-0-by-davex.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius Black Golden Chroma/black-golden-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius Black Golden Chroma/black-golden-chroma_1.0.0.fantome",
+   "size": 1971431,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20Black%20Golden%20Chroma/black-golden-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius Black Golden Chroma/mecha-kingdoms-darius-black-golden-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius Black Golden Chroma/mecha-kingdoms-darius-black-golden-chroma_1.0.0.fantome",
+   "size": 1971431,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20Black%20Golden%20Chroma/mecha-kingdoms-darius-black-golden-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius Black Red Chroma/black-red-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius Black Red Chroma/black-red-chroma_1.0.0.fantome",
+   "size": 1907955,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20Black%20Red%20Chroma/black-red-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius Black Red Chroma/mecha-kingdoms-darius-black-red-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius Black Red Chroma/mecha-kingdoms-darius-black-red-chroma_1.0.0.fantome",
+   "size": 1907955,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20Black%20Red%20Chroma/mecha-kingdoms-darius-black-red-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius Purple Chroma/mecha-kingdoms-darius-purple-chroma.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius Purple Chroma/mecha-kingdoms-darius-purple-chroma.fantome",
+   "size": 3136193,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20Purple%20Chroma/mecha-kingdoms-darius-purple-chroma.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius Red Chroma/mecha-kingdom-darius-red-chroma.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius Red Chroma/mecha-kingdom-darius-red-chroma.fantome",
+   "size": 2954688,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20Red%20Chroma/mecha-kingdom-darius-red-chroma.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius White Blue Chroma/blue-white-blue-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius White Blue Chroma/blue-white-blue-chroma_1.0.0.fantome",
+   "size": 3581553,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20White%20Blue%20Chroma/blue-white-blue-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius White Blue Chroma/mecha-kingdoms-darius-blue-white-blue-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius White Blue Chroma/mecha-kingdoms-darius-blue-white-blue-chroma_1.0.0.fantome",
+   "size": 3581553,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20White%20Blue%20Chroma/mecha-kingdoms-darius-blue-white-blue-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius White Red Chroma/mecha-kingdoms-darius-white-red-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius White Red Chroma/mecha-kingdoms-darius-white-red-chroma_1.0.0.fantome",
+   "size": 3336525,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20White%20Red%20Chroma/mecha-kingdoms-darius-white-red-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Darius White Red Chroma/white-red-chroma_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Darius White Red Chroma/white-red-chroma_1.0.0.fantome",
+   "size": 3336525,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Darius%20White%20Red%20Chroma/white-red-chroma_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha Kingdoms Garen Purple Chroma/mecha-kingdoms-garen-purple-chroma.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha Kingdoms Garen Purple Chroma/mecha-kingdoms-garen-purple-chroma.fantome",
+   "size": 3225936,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20Kingdoms%20Garen%20Purple%20Chroma/mecha-kingdoms-garen-purple-chroma.fantome"
+  },
+  "RF_Storage1/Part1/Mecha MINECRAFT Sion/Mecha Sion MC V1.0.0 by Eikori and Konradosj_[1.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha MINECRAFT Sion/Mecha Sion MC V1.0.0 by Eikori and Konradosj_[1.0.1].fantome",
+   "size": 1307324,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20MINECRAFT%20Sion/Mecha%20Sion%20MC%20V1.0.0%20by%20Eikori%20and%20Konradosj_%5B1.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mecha MINECRAFT Sion/mecha-minecraft-sion_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha MINECRAFT Sion/mecha-minecraft-sion_1.0.0.fantome",
+   "size": 2536510,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20MINECRAFT%20Sion/mecha-minecraft-sion_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mecha MINECRAFT Sion/mecha-sion-mc-v1-0-0-by-eikori-and-konradosj.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mecha MINECRAFT Sion/mecha-sion-mc-v1-0-0-by-eikori-and-konradosj.fantome",
+   "size": 1307324,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mecha%20MINECRAFT%20Sion/mecha-sion-mc-v1-0-0-by-eikori-and-konradosj.fantome"
+  },
+  "RF_Storage1/Part1/Mega Alakazam Yunara/Mega Alakazam Yunara V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Alakazam Yunara/Mega Alakazam Yunara V1.0 by Blaster_[0.0.1].fantome",
+   "size": 5503594,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Alakazam%20Yunara/Mega%20Alakazam%20Yunara%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Alakazam Yunara/mega-alakazam-yunara-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Alakazam Yunara/mega-alakazam-yunara-v1-0-by-blaster.fantome",
+   "size": 5503594,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Alakazam%20Yunara/mega-alakazam-yunara-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/Mega Chesnaught Zaahen/Mega Chesnaught Zaahen V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Chesnaught Zaahen/Mega Chesnaught Zaahen V1.0 by Blaster_[0.0.1].fantome",
+   "size": 6777339,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Chesnaught%20Zaahen/Mega%20Chesnaught%20Zaahen%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Chesnaught Zaahen/Mega Chesnaught Zaahen_Main.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Chesnaught Zaahen/Mega Chesnaught Zaahen_Main.fantome",
+   "size": 6777339,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Chesnaught%20Zaahen/Mega%20Chesnaught%20Zaahen_Main.fantome"
+  },
+  "RF_Storage1/Part1/Mega Chesnaught Zaahen/mega-chesnaught-zaahen-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Chesnaught Zaahen/mega-chesnaught-zaahen-v1-0-by-blaster.fantome",
+   "size": 6777339,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Chesnaught%20Zaahen/mega-chesnaught-zaahen-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/Mega Feraligatr Warwick/Mega Feraligatr Warwick V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Feraligatr Warwick/Mega Feraligatr Warwick V1.0 by Blaster_[0.0.1].fantome",
+   "size": 5307315,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Feraligatr%20Warwick/Mega%20Feraligatr%20Warwick%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Feraligatr Warwick/mega-feraligatr-warwick-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Feraligatr Warwick/mega-feraligatr-warwick-v1-0-by-blaster.fantome",
+   "size": 5307315,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Feraligatr%20Warwick/mega-feraligatr-warwick-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/Mega Gallade Talon/Mega Gallade Talon V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Gallade Talon/Mega Gallade Talon V1.0 by Blaster_[0.0.1].fantome",
+   "size": 3222812,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Gallade%20Talon/Mega%20Gallade%20Talon%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Gallade Talon/mega-gallade-talon-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Gallade Talon/mega-gallade-talon-v1-0-by-blaster.fantome",
+   "size": 3222812,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Gallade%20Talon/mega-gallade-talon-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/Mega Greninja Zed/mega-greninja-fix.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Greninja Zed/mega-greninja-fix.fantome",
+   "size": 19522201,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Greninja%20Zed/mega-greninja-fix.fantome"
+  },
+  "RF_Storage1/Part1/Mega Greninja Zed/mega-greninja-zed_0.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Greninja Zed/mega-greninja-zed_0.0.1.fantome",
+   "size": 13070377,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Greninja%20Zed/mega-greninja-zed_0.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Mega Greninja Zed/mega-greninja-zed_0.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Greninja Zed/mega-greninja-zed_0.0.2.fantome",
+   "size": 19397738,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Greninja%20Zed/mega-greninja-zed_0.0.2.fantome"
+  },
+  "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2-0-0-1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2-0-0-1.fantome",
+   "size": 2933161,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Lucario%20Jax%20V2/mega-lucario-jax-v2-0-0-1.fantome"
+  },
+  "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2_0.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2_0.0.1.fantome",
+   "size": 2016356,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Lucario%20Jax%20V2/mega-lucario-jax-v2_0.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2_0.0.1_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2_0.0.1_[0.0.1].fantome",
+   "size": 2016356,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Lucario%20Jax%20V2/mega-lucario-jax-v2_0.0.1_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2_0.0.1_[0.0.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Lucario Jax V2/mega-lucario-jax-v2_0.0.1_[0.0.2].fantome",
+   "size": 2933161,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Lucario%20Jax%20V2/mega-lucario-jax-v2_0.0.1_%5B0.0.2%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Medicham Ryze/Mega Medichamp Ryze V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Medicham Ryze/Mega Medichamp Ryze V1.0 by Blaster_[0.0.1].fantome",
+   "size": 6152381,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Medicham%20Ryze/Mega%20Medichamp%20Ryze%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mega Medicham Ryze/mega-medichamp-ryze-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mega Medicham Ryze/mega-medichamp-ryze-v1-0-by-blaster.fantome",
+   "size": 6152381,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mega%20Medicham%20Ryze/mega-medichamp-ryze-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.0.0.fantome",
+   "size": 2295927,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Megaman%20Zero%20(Yasuo)/megaman-zero-yasuo_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.1.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.1.3.fantome",
+   "size": 13172474,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Megaman%20Zero%20(Yasuo)/megaman-zero-yasuo_1.1.3.fantome"
+  },
+  "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.1.4.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.1.4.fantome",
+   "size": 12696835,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Megaman%20Zero%20(Yasuo)/megaman-zero-yasuo_1.1.4.fantome"
+  },
+  "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.1.5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Megaman Zero (Yasuo)/megaman-zero-yasuo_1.1.5.fantome",
+   "size": 16969817,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Megaman%20Zero%20(Yasuo)/megaman-zero-yasuo_1.1.5.fantome"
+  },
+  "RF_Storage1/Part1/Metin2  Yasuo/metin2-yasuo_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2  Yasuo/metin2-yasuo_1.0.0.fantome",
+   "size": 1431888,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20%20Yasuo/metin2-yasuo_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Aatrox/metin2-aatrox-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Aatrox/metin2-aatrox-1-0-0.fantome",
+   "size": 1361516,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Aatrox/metin2-aatrox-1-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Barbarian Knight Tryndamere/metin2-barbarian-knight-tryndamere_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Barbarian Knight Tryndamere/metin2-barbarian-knight-tryndamere_1.0.0.fantome",
+   "size": 158516,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Barbarian%20Knight%20Tryndamere/metin2-barbarian-knight-tryndamere_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Darius/metin2-darius-2-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Darius/metin2-darius-2-0-0.fantome",
+   "size": 1653777,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Darius/metin2-darius-2-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Darius/metin2-darius_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Darius/metin2-darius_1.0.0.fantome",
+   "size": 1445537,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Darius/metin2-darius_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Darius/metin2-darius_2.0.0_[2.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Darius/metin2-darius_2.0.0_[2.0.1].fantome",
+   "size": 1653777,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Darius/metin2-darius_2.0.0_%5B2.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Fiora/metin2-fiora_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Fiora/metin2-fiora_1.0.0.fantome",
+   "size": 1460384,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Fiora/metin2-fiora_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Jax/metin2-jax_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Jax/metin2-jax_1.0.0.fantome",
+   "size": 1299285,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Jax/metin2-jax_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Katarina/metin2-katarina-2-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Katarina/metin2-katarina-2-0-0.fantome",
+   "size": 1251436,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Katarina/metin2-katarina-2-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Katarina/metin2-katarina_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Katarina/metin2-katarina_1.0.0.fantome",
+   "size": 2308193,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Katarina/metin2-katarina_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Olaf/metin2-olaf-2-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Olaf/metin2-olaf-2-0-0.fantome",
+   "size": 153439,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Olaf/metin2-olaf-2-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Olaf/metin2-olaf_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Olaf/metin2-olaf_1.0.0.fantome",
+   "size": 165474,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Olaf/metin2-olaf_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Swain/metin2-swain-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Swain/metin2-swain-1-0-0.fantome",
+   "size": 5323529,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Swain/metin2-swain-1-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Trundle/metin2-trundle_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Trundle/metin2-trundle_1.0.0.fantome",
+   "size": 689753,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Trundle/metin2-trundle_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Viego/metin2-viego-2-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Viego/metin2-viego-2-0-0.fantome",
+   "size": 1261347,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Viego/metin2-viego-2-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Viego/metin2-viego_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Viego/metin2-viego_1.0.0.fantome",
+   "size": 1311155,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Viego/metin2-viego_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.0.fantome",
+   "size": 2418131,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Zaahen%20V2/metin2-zaahen-v2_2.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.0_[2.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.0_[2.0.0].fantome",
+   "size": 2418131,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Zaahen%20V2/metin2-zaahen-v2_2.0.0_%5B2.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.1.fantome",
+   "size": 2276231,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Zaahen%20V2/metin2-zaahen-v2_2.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.1_[2.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Zaahen V2/metin2-zaahen-v2_2.0.1_[2.0.1].fantome",
+   "size": 2276231,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Zaahen%20V2/metin2-zaahen-v2_2.0.1_%5B2.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Metin2 Zaahen/metin2-zaahen_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Metin2 Zaahen/metin2-zaahen_1.0.0.fantome",
+   "size": 1308412,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Metin2%20Zaahen/metin2-zaahen_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mew Zoe/Mew Zoe  V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mew Zoe/Mew Zoe  V1.0 by Blaster_[0.0.1].fantome",
+   "size": 5827047,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mew%20Zoe/Mew%20Zoe%20%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/Mew Zoe/mew-zoe-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mew Zoe/mew-zoe-v1-0-by-blaster.fantome",
+   "size": 5827047,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mew%20Zoe/mew-zoe-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/Mihawk - Viego/mihawk-dracule-viego.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mihawk - Viego/mihawk-dracule-viego.fantome",
+   "size": 18808731,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mihawk%20-%20Viego/mihawk-dracule-viego.fantome"
+  },
+  "RF_Storage1/Part1/Milei Darius/milei-darius-1-2-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Milei Darius/milei-darius-1-2-0.fantome",
+   "size": 28189164,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Milei%20Darius/milei-darius-1-2-0.fantome"
+  },
+  "RF_Storage1/Part1/Milei Darius/milei-darius_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Milei Darius/milei-darius_1.0.0.fantome",
+   "size": 8382271,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Milei%20Darius/milei-darius_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Milei Darius/milei-darius_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Milei Darius/milei-darius_1.1.0.fantome",
+   "size": 11015353,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Milei%20Darius/milei-darius_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/Minato NekAqua Yasuo V1.2.1 by The Melancholy Of Slime_[1.1.4].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/Minato NekAqua Yasuo V1.2.1 by The Melancholy Of Slime_[1.1.4].fantome",
+   "size": 27351309,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/Minato%20NekAqua%20Yasuo%20V1.2.1%20by%20The%20Melancholy%20Of%20Slime_%5B1.1.4%5D.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo-1-1-3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo-1-1-3.fantome",
+   "size": 26359187,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-aqua-yasuo-1-1-3.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_0.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_0.0.1.fantome",
+   "size": 14857612,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-aqua-yasuo_0.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.0.0.fantome",
+   "size": 6234054,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-aqua-yasuo_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.1.0.fantome",
+   "size": 26035880,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-aqua-yasuo_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.1.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.1.1.fantome",
+   "size": 26359087,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-aqua-yasuo_1.1.1.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.1.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-aqua-yasuo_1.1.2.fantome",
+   "size": 26359176,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-aqua-yasuo_1.1.2.fantome"
+  },
+  "RF_Storage1/Part1/Minato Aqua Yasuo/minato-nek-aqua-yasuo-v1-2-1-by-the-melancholy-of-slime.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minato Aqua Yasuo/minato-nek-aqua-yasuo-v1-2-1-by-the-melancholy-of-slime.fantome",
+   "size": 27351309,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minato%20Aqua%20Yasuo/minato-nek-aqua-yasuo-v1-2-1-by-the-melancholy-of-slime.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Aatrox/minecraft-aatrox-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Aatrox/minecraft-aatrox-1-0-0.fantome",
+   "size": 974220,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Aatrox/minecraft-aatrox-1-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Aatrox/minecraft-aatrox-2-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Aatrox/minecraft-aatrox-2-0-0.fantome",
+   "size": 1499595,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Aatrox/minecraft-aatrox-2-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Skarner/MC SkaSkarner V1.0.0 by Konradosj and Eikori_[1.0.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Skarner/MC SkaSkarner V1.0.0 by Konradosj and Eikori_[1.0.2].fantome",
+   "size": 1332750,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Skarner/MC%20SkaSkarner%20V1.0.0%20by%20Konradosj%20and%20Eikori_%5B1.0.2%5D.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Skarner/mc-ska-skarner-v1-0-0-by-konradosj-and-eikori.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Skarner/mc-ska-skarner-v1-0-0-by-konradosj-and-eikori.fantome",
+   "size": 1332750,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Skarner/mc-ska-skarner-v1-0-0-by-konradosj-and-eikori.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Skarner/minecraft-skarner_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Skarner/minecraft-skarner_1.0.0.fantome",
+   "size": 414416,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Skarner/minecraft-skarner_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Skarner/minecraft-skarner_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Skarner/minecraft-skarner_1.0.1.fantome",
+   "size": 1332751,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Skarner/minecraft-skarner_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Steve Camille/camille-minecraft-steve-v1-0-0-by-aropatnik.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Steve Camille/camille-minecraft-steve-v1-0-0-by-aropatnik.fantome",
+   "size": 423965,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Steve%20Camille/camille-minecraft-steve-v1-0-0-by-aropatnik.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Twitch/MC Twitch MODEL V1.0.3 by Konradosj and Eikori_[1.0.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Twitch/MC Twitch MODEL V1.0.3 by Konradosj and Eikori_[1.0.2].fantome",
+   "size": 324095,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Twitch/MC%20Twitch%20MODEL%20V1.0.3%20by%20Konradosj%20and%20Eikori_%5B1.0.2%5D.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Twitch/MC Twitch SFX V1.0.3 by Konradosj and Eikori_[1.0.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Twitch/MC Twitch SFX V1.0.3 by Konradosj and Eikori_[1.0.2].fantome",
+   "size": 927544,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Twitch/MC%20Twitch%20SFX%20V1.0.3%20by%20Konradosj%20and%20Eikori_%5B1.0.2%5D.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Twitch/mc-twitch-model-v1-0-3-by-konradosj-and-eikori.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Twitch/mc-twitch-model-v1-0-3-by-konradosj-and-eikori.fantome",
+   "size": 324095,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Twitch/mc-twitch-model-v1-0-3-by-konradosj-and-eikori.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Twitch/mc-twitch-sfx-v1-0-3-by-konradosj-and-eikori.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Twitch/mc-twitch-sfx-v1-0-3-by-konradosj-and-eikori.fantome",
+   "size": 927544,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Twitch/mc-twitch-sfx-v1-0-3-by-konradosj-and-eikori.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Twitch/minecraft-twitch_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Twitch/minecraft-twitch_1.0.0.fantome",
+   "size": 656090,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Twitch/minecraft-twitch_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Twitch/minecraft-twitch_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Twitch/minecraft-twitch_1.0.1.fantome",
+   "size": 927506,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Twitch/minecraft-twitch_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Minecraft Urgot/minecraft-urgot_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Minecraft Urgot/minecraft-urgot_1.0.0.fantome",
+   "size": 414709,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Minecraft%20Urgot/minecraft-urgot_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mini Heart Font/mini-heart-font_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mini Heart Font/mini-heart-font_1.0.0.fantome",
+   "size": 115618,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mini%20Heart%20Font/mini-heart-font_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/MiziSua Scoreboard - Alien Stage/mizi-sua-scoreboard-hud-alien-stage.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/MiziSua Scoreboard - Alien Stage/mizi-sua-scoreboard-hud-alien-stage.fantome",
+   "size": 265910,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/MiziSua%20Scoreboard%20-%20Alien%20Stage/mizi-sua-scoreboard-hud-alien-stage.fantome"
+  },
+  "RF_Storage1/Part1/Moai Gragas/moai-gragas_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Moai Gragas/moai-gragas_1.1.0.fantome",
+   "size": 6547735,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Moai%20Gragas/moai-gragas_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Mobius Lissandra/infinite-ouroboros.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mobius Lissandra/infinite-ouroboros.fantome",
+   "size": 14755771,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mobius%20Lissandra/infinite-ouroboros.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Gwen/mochi-pop-gwen_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Gwen/mochi-pop-gwen_1.0.0.fantome",
+   "size": 19596072,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Gwen/mochi-pop-gwen_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Gwen/mochi-pop-gwen_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Gwen/mochi-pop-gwen_1.1.0.fantome",
+   "size": 19488961,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Gwen/mochi-pop-gwen_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Jinx/mochi-pop-jinx_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Jinx/mochi-pop-jinx_1.0.0.fantome",
+   "size": 11090684,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Jinx/mochi-pop-jinx_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Jinx/mochi-pop-jinx_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Jinx/mochi-pop-jinx_1.1.0.fantome",
+   "size": 10978097,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Jinx/mochi-pop-jinx_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Katarina/mochi-pop-katarina_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Katarina/mochi-pop-katarina_1.0.0.fantome",
+   "size": 10001170,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Katarina/mochi-pop-katarina_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Katarina/mochi-pop-katarina_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Katarina/mochi-pop-katarina_1.1.0.fantome",
+   "size": 9901487,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Katarina/mochi-pop-katarina_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Lux/mochi-pop-lux_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Lux/mochi-pop-lux_1.0.0.fantome",
+   "size": 10454034,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Lux/mochi-pop-lux_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Lux/mochi-pop-lux_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Lux/mochi-pop-lux_1.1.0.fantome",
+   "size": 10337443,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Lux/mochi-pop-lux_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Seraphine/mochi-pop-seraphine_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Seraphine/mochi-pop-seraphine_1.0.0.fantome",
+   "size": 14161222,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Seraphine/mochi-pop-seraphine_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mochi Pop Seraphine/mochi-pop-seraphine_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mochi Pop Seraphine/mochi-pop-seraphine_1.1.0.fantome",
+   "size": 13917316,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mochi%20Pop%20Seraphine/mochi-pop-seraphine_1.1.0.fantome"
+  },
+  "RF_Storage1/Part1/Monster 1 - Security Guard (Spooky's Jump Scare Mansion)/sett-monster-1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Monster 1 - Security Guard (Spooky's Jump Scare Mansion)/sett-monster-1.fantome",
+   "size": 366580,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Monster%201%20-%20Security%20Guard%20(Spooky's%20Jump%20Scare%20Mansion)/sett-monster-1.fantome"
+  },
+  "RF_Storage1/Part1/Moon Knight Zed/moon-knight-zed-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Moon Knight Zed/moon-knight-zed-1-0-0.fantome",
+   "size": 987085,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Moon%20Knight%20Zed/moon-knight-zed-1-0-0.fantome"
+  },
+  "RF_Storage1/Part1/Mordekaiser - Into the Arcane/into-the-arcane-mordekaiser.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mordekaiser - Into the Arcane/into-the-arcane-mordekaiser.fantome",
+   "size": 276392,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mordekaiser%20-%20Into%20the%20Arcane/into-the-arcane-mordekaiser.fantome"
+  },
+  "RF_Storage1/Part1/Mordekaiser - Into the Arcane/into-the-arcane-mordekaiser_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mordekaiser - Into the Arcane/into-the-arcane-mordekaiser_1.0.0.fantome",
+   "size": 276437,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mordekaiser%20-%20Into%20the%20Arcane/into-the-arcane-mordekaiser_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/Mordekaiser Metal Revenant/mordekaiser-metal-revenant_2.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mordekaiser Metal Revenant/mordekaiser-metal-revenant_2.0.1.fantome",
+   "size": 18183102,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mordekaiser%20Metal%20Revenant/mordekaiser-metal-revenant_2.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Mordekaiser Metal Revenant/mordekaiser-metal-revenant_2.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mordekaiser Metal Revenant/mordekaiser-metal-revenant_2.0.2.fantome",
+   "size": 17130348,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mordekaiser%20Metal%20Revenant/mordekaiser-metal-revenant_2.0.2.fantome"
+  },
+  "RF_Storage1/Part1/Mordekaiser Whatsapp (another)/Default skin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mordekaiser Whatsapp (another)/Default skin.fantome",
+   "size": 2625918,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mordekaiser%20Whatsapp%20(another)/Default%20skin.fantome"
+  },
+  "RF_Storage1/Part1/Mordekaiser Whatsapp (another)/Mordekaiser Whatsapp V1.0.0 by Chammad.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mordekaiser Whatsapp (another)/Mordekaiser Whatsapp V1.0.0 by Chammad.fantome",
+   "size": 2625918,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mordekaiser%20Whatsapp%20(another)/Mordekaiser%20Whatsapp%20V1.0.0%20by%20Chammad.fantome"
+  },
+  "RF_Storage1/Part1/Morgaga SFX/morgaga-v1-0-by-zintos.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Morgaga SFX/morgaga-v1-0-by-zintos.fantome",
+   "size": 25819576,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Morgaga%20SFX/morgaga-v1-0-by-zintos.fantome"
+  },
+  "RF_Storage1/Part1/Mr. Freeman hwei/mr-freeman-hwei-v1-0-0-by-mojkqueira.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mr. Freeman hwei/mr-freeman-hwei-v1-0-0-by-mojkqueira.fantome",
+   "size": 11046673,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mr.%20Freeman%20hwei/mr-freeman-hwei-v1-0-0-by-mojkqueira.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yasuo/YASUO FIX.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yasuo/YASUO FIX.fantome",
+   "size": 1466206,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yasuo/YASUO%20FIX.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yasuo/mugetsu-yasuo-update-q3-fix-04022026.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yasuo/mugetsu-yasuo-update-q3-fix-04022026.fantome",
+   "size": 1779284,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yasuo/mugetsu-yasuo-update-q3-fix-04022026.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yasuo/mugetsu-yasuo_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yasuo/mugetsu-yasuo_1.0.1.fantome",
+   "size": 1059752,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yasuo/mugetsu-yasuo_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yasuo/mugetsu-yasuo_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yasuo/mugetsu-yasuo_1.0.2.fantome",
+   "size": 1088682,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yasuo/mugetsu-yasuo_1.0.2.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/YONE FIX.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/YONE FIX.fantome",
+   "size": 1825163,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/YONE%20FIX.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone-e-fix-27012026.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone-e-fix-27012026.fantome",
+   "size": 1995594,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/mugetsu-yone-e-fix-27012026.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.1.fantome",
+   "size": 435821,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/mugetsu-yone_1.0.1.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.2.fantome",
+   "size": 436884,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/mugetsu-yone_1.0.2.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.3.fantome",
+   "size": 2365706,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/mugetsu-yone_1.0.3.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.4.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/mugetsu-yone_1.0.4.fantome",
+   "size": 2365706,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/mugetsu-yone_1.0.4.fantome"
+  },
+  "RF_Storage1/Part1/Mugetsu Yone/myone-2610.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mugetsu Yone/myone-2610.fantome",
+   "size": 1958278,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mugetsu%20Yone/myone-2610.fantome"
+  },
+  "RF_Storage1/Part1/Myrmidon Pantheon/pantheon.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Myrmidon Pantheon/pantheon.fantome",
+   "size": 278076,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Myrmidon%20Pantheon/pantheon.fantome"
+  },
+  "RF_Storage1/Part1/Mythmaker Irelia chroma VFX/mythmaker-irelia-chroma-vfx-by-suriin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mythmaker Irelia chroma VFX/mythmaker-irelia-chroma-vfx-by-suriin.fantome",
+   "size": 30616625,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mythmaker%20Irelia%20chroma%20VFX/mythmaker-irelia-chroma-vfx-by-suriin.fantome"
+  },
+  "RF_Storage1/Part1/Mythmaker Irelia chroma VFX/mythmaker-irelia-chroma-vfx.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mythmaker Irelia chroma VFX/mythmaker-irelia-chroma-vfx.fantome",
+   "size": 25321377,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mythmaker%20Irelia%20chroma%20VFX/mythmaker-irelia-chroma-vfx.fantome"
+  },
+  "RF_Storage1/Part1/Mythmaker Nami Chroma VFX/mythmaker-nami-chroma-vfx-by-suriin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mythmaker Nami Chroma VFX/mythmaker-nami-chroma-vfx-by-suriin.fantome",
+   "size": 24798308,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mythmaker%20Nami%20Chroma%20VFX/mythmaker-nami-chroma-vfx-by-suriin.fantome"
+  },
+  "RF_Storage1/Part1/Mythmaker Nami Chroma VFX/mythmaker-nami-chroma-vfx-v1-0-2-by-suriin.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mythmaker Nami Chroma VFX/mythmaker-nami-chroma-vfx-v1-0-2-by-suriin.fantome",
+   "size": 24590304,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mythmaker%20Nami%20Chroma%20VFX/mythmaker-nami-chroma-vfx-v1-0-2-by-suriin.fantome"
+  },
+  "RF_Storage1/Part1/Mythmaker Nami Chroma VFX/mythmaker-nami-chroma-vfx.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mythmaker Nami Chroma VFX/mythmaker-nami-chroma-vfx.fantome",
+   "size": 15649628,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mythmaker%20Nami%20Chroma%20VFX/mythmaker-nami-chroma-vfx.fantome"
+  },
+  "RF_Storage1/Part1/Mythmaker Zoe/mythmaker-zoe_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Mythmaker Zoe/mythmaker-zoe_1.0.0.fantome",
+   "size": 420368,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Mythmaker%20Zoe/mythmaker-zoe_1.0.0.fantome"
+  },
+  "RF_Storage1/Part1/N and Reshiram Shyvana/N and Reshiram Shyvana V1.0 by Blaster_[0.0.1].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/N and Reshiram Shyvana/N and Reshiram Shyvana V1.0 by Blaster_[0.0.1].fantome",
+   "size": 10539413,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/N%20and%20Reshiram%20Shyvana/N%20and%20Reshiram%20Shyvana%20V1.0%20by%20Blaster_%5B0.0.1%5D.fantome"
+  },
+  "RF_Storage1/Part1/N and Reshiram Shyvana/n-and-reshiram-shyvana-v1-0-by-blaster.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/N and Reshiram Shyvana/n-and-reshiram-shyvana-v1-0-by-blaster.fantome",
+   "size": 10539413,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/N%20and%20Reshiram%20Shyvana/n-and-reshiram-shyvana-v1-0-by-blaster.fantome"
+  },
+  "RF_Storage1/Part1/NEO Spamton Kassadin SFX/neo-spamton-kassadin-sfx_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/NEO Spamton Kassadin SFX/neo-spamton-kassadin-sfx_1.0.0.fantome",
+   "size": 641739,
+   "first_seen": "2026-12-29T10:03:31.144Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/NEO%20Spamton%20Kassadin%20SFX/neo-spamton-kassadin-sfx_1.0.0.fantome"
   }
  },
  "images": {
