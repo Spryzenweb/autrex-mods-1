@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-29T18:17:59.436Z",
+ "updated_at": "2026-12-29T18:20:46.827Z",
  "repo_bytes": {
-  "autrex-mods-1": 46010064865
+  "autrex-mods-1": 47271317407
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -48725,6 +48725,1278 @@
    "first_seen": "2026-12-29T18:17:51.000Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Creepy%20Moment%20Font%20V1.1%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Font Pack/Halloween Font Pack-artifact-3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Font Pack/Halloween Font Pack-artifact-3.fantome",
+   "size": 209166,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Halloween%20Font%20Pack-artifact-3.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Font Pack/Halloween Font Pack-artifact-4.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Font Pack/Halloween Font Pack-artifact-4.fantome",
+   "size": 209166,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Halloween%20Font%20Pack-artifact-4.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Font Pack/Halloween Font Pack-artifact-5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Font Pack/Halloween Font Pack-artifact-5.fantome",
+   "size": 78219,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Halloween%20Font%20Pack-artifact-5.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Font Pack/Halloween Treats Font V1.1 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Font Pack/Halloween Treats Font V1.1 by Tyre 4770.fantome",
+   "size": 8983,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Halloween%20Treats%20Font%20V1.1%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Font Pack/Hocus Pocus Font V1.1 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Font Pack/Hocus Pocus Font V1.1 by Tyre 4770.fantome",
+   "size": 209166,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Hocus%20Pocus%20Font%20V1.1%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Font Pack/Spooky Whisper Font V1.1 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Font Pack/Spooky Whisper Font V1.1 by Tyre 4770.fantome",
+   "size": 78219,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Font%20Pack/Spooky%20Whisper%20Font%20V1.1%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Candy Recall V1.0 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Candy Recall V1.0 by Tyre 4770.fantome",
+   "size": 495456,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Candy%20Recall%20V1.0%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Fright Night Recall 2 V1.0 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Fright Night Recall 2 V1.0 by Tyre 4770.fantome",
+   "size": 64258,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Fright%20Night%20Recall%202%20V1.0%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Fright Night Recall V1.0 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Fright Night Recall V1.0 by Tyre 4770.fantome",
+   "size": 83213,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Fright%20Night%20Recall%20V1.0%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-3.fantome",
+   "size": 83213,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Halloween%20Recall%20Pack-artifact-3.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-4.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-4.fantome",
+   "size": 83213,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Halloween%20Recall%20Pack-artifact-4.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-5.fantome",
+   "size": 274992,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Halloween%20Recall%20Pack-artifact-5.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-6.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Halloween Recall Pack-artifact-6.fantome",
+   "size": 318493,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Halloween%20Recall%20Pack-artifact-6.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Pumpkin Mansion Recall V1.0 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Pumpkin Mansion Recall V1.0 by Tyre 4770.fantome",
+   "size": 274992,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Pumpkin%20Mansion%20Recall%20V1.0%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Halloween Recall Pack/Spooky Pumpkin Recall V1.0 by Tyre 4770.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Halloween Recall Pack/Spooky Pumpkin Recall V1.0 by Tyre 4770.fantome",
+   "size": 318493,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Halloween%20Recall%20Pack/Spooky%20Pumpkin%20Recall%20V1.0%20by%20Tyre%204770.fantome"
+  },
+  "RF_Storage1/Part3/Hanazono Yurine Mundo/hanazono-yurine-mundo-v1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hanazono Yurine Mundo/hanazono-yurine-mundo-v1-0-0.fantome",
+   "size": 17311646,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hanazono%20Yurine%20Mundo/hanazono-yurine-mundo-v1-0-0.fantome"
+  },
+  "RF_Storage1/Part3/Hanazono Yurine Mundo/hanazono-yurine-mundo-v1-1-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hanazono Yurine Mundo/hanazono-yurine-mundo-v1-1-0.fantome",
+   "size": 17311602,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hanazono%20Yurine%20Mundo/hanazono-yurine-mundo-v1-1-0.fantome"
+  },
+  "RF_Storage1/Part3/Hank lucian/hank-lucian_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hank lucian/hank-lucian_1.0.1.fantome",
+   "size": 2650901,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hank%20lucian/hank-lucian_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hank lucian/hank-lucian_2.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hank lucian/hank-lucian_2.0.1.fantome",
+   "size": 2708742,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hank%20lucian/hank-lucian_2.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Harpy Fighter Gwen/harpy-fighter-gwen_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Harpy Fighter Gwen/harpy-fighter-gwen_1.0.0.fantome",
+   "size": 27015696,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Harpy%20Fighter%20Gwen/harpy-fighter-gwen_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Harpy Gwen/harpy-gwen_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Harpy Gwen/harpy-gwen_1.0.0.fantome",
+   "size": 2169531,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Harpy%20Gwen/harpy-gwen_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Harpy Queen Gwen/harpy-queen-gwen_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Harpy Queen Gwen/harpy-queen-gwen_1.0.0.fantome",
+   "size": 27258922,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Harpy%20Queen%20Gwen/harpy-queen-gwen_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Harpy Squad Seraphine/harpy-squad-seraphine_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Harpy Squad Seraphine/harpy-squad-seraphine_1.0.0.fantome",
+   "size": 6418488,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Harpy%20Squad%20Seraphine/harpy-squad-seraphine_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hattress Alice Caitlyn/hattress-alice-caitlyn.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hattress Alice Caitlyn/hattress-alice-caitlyn.fantome",
+   "size": 6122984,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hattress%20Alice%20Caitlyn/hattress-alice-caitlyn.fantome"
+  },
+  "RF_Storage1/Part3/Hattress Alice Caitlyn/hattress-alice-caitlyn_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hattress Alice Caitlyn/hattress-alice-caitlyn_1.0.0.fantome",
+   "size": 6122793,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hattress%20Alice%20Caitlyn/hattress-alice-caitlyn_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Headhunter Ambessa/headhunter-ambessa_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Headhunter Ambessa/headhunter-ambessa_1.1.0.fantome",
+   "size": 7122971,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Headhunter%20Ambessa/headhunter-ambessa_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Headhunter Katarina/headhunter-katarina_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Headhunter Katarina/headhunter-katarina_1.2.0.fantome",
+   "size": 11251329,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Headhunter%20Katarina/headhunter-katarina_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Headhunter Katarina/headhunter-katarina_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Headhunter Katarina/headhunter-katarina_1.3.0.fantome",
+   "size": 11250109,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Headhunter%20Katarina/headhunter-katarina_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Headhunter Katarina/headhunter-katarina_1.4.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Headhunter Katarina/headhunter-katarina_1.4.0.fantome",
+   "size": 11270048,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Headhunter%20Katarina/headhunter-katarina_1.4.0.fantome"
+  },
+  "RF_Storage1/Part3/Heartseeker Jhin/heartseeker-jhin_1.0.5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heartseeker Jhin/heartseeker-jhin_1.0.5.fantome",
+   "size": 9257273,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heartseeker%20Jhin/heartseeker-jhin_1.0.5.fantome"
+  },
+  "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee-1-0-1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee-1-0-1.fantome",
+   "size": 9742683,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heartseeker%20Nidalee/heartseeker-nidalee-1-0-1.fantome"
+  },
+  "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee_1.0.0.fantome",
+   "size": 9727765,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heartseeker%20Nidalee/heartseeker-nidalee_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee_1.0.1.fantome",
+   "size": 9742683,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heartseeker%20Nidalee/heartseeker-nidalee_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee_1.0.1_[1.0.2].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heartseeker Nidalee/heartseeker-nidalee_1.0.1_[1.0.2].fantome",
+   "size": 9742683,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heartseeker%20Nidalee/heartseeker-nidalee_1.0.1_%5B1.0.2%5D.fantome"
+  },
+  "RF_Storage1/Part3/Heartseeker Quinn - Frosted/quinn-heartseeker-frosted-1-0-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heartseeker Quinn - Frosted/quinn-heartseeker-frosted-1-0-0.fantome",
+   "size": 7681850,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heartseeker%20Quinn%20-%20Frosted/quinn-heartseeker-frosted-1-0-0.fantome"
+  },
+  "RF_Storage1/Part3/Hecarim DaBaby/da-baby-hecarim_1511.1.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hecarim DaBaby/da-baby-hecarim_1511.1.1.fantome",
+   "size": 8237410,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hecarim%20DaBaby/da-baby-hecarim_1511.1.1.fantome"
+  },
+  "RF_Storage1/Part3/Heimerrick The Shepherd of Science or something/heimerrick.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heimerrick The Shepherd of Science or something/heimerrick.fantome",
+   "size": 9346852,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heimerrick%20The%20Shepherd%20of%20Science%20or%20something/heimerrick.fantome"
+  },
+  "RF_Storage1/Part3/Heroes of Newerth Devourer Dr. Mundo/heroes-of-newerth-devourer-dr-mundo_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heroes of Newerth Devourer Dr. Mundo/heroes-of-newerth-devourer-dr-mundo_1.0.0.fantome",
+   "size": 1164255,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heroes%20of%20Newerth%20Devourer%20Dr.%20Mundo/heroes-of-newerth-devourer-dr-mundo_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Heroes of Newerth Devourer Dr. Mundo/heroes-of-newerth-devourer-dr-mundo_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heroes of Newerth Devourer Dr. Mundo/heroes-of-newerth-devourer-dr-mundo_1.0.1.fantome",
+   "size": 1150830,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heroes%20of%20Newerth%20Devourer%20Dr.%20Mundo/heroes-of-newerth-devourer-dr-mundo_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Heroes of Newerth Jereziah Garen/heroes-of-newerth-jereziah-garen_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heroes of Newerth Jereziah Garen/heroes-of-newerth-jereziah-garen_1.0.0.fantome",
+   "size": 740754,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heroes%20of%20Newerth%20Jereziah%20Garen/heroes-of-newerth-jereziah-garen_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Heroes of Newerth Legionnaire Darius/heroes-of-newerth-legionnaire-darius_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Heroes of Newerth Legionnaire Darius/heroes-of-newerth-legionnaire-darius_1.0.0.fantome",
+   "size": 469186,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Heroes%20of%20Newerth%20Legionnaire%20Darius/heroes-of-newerth-legionnaire-darius_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_0.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_0.0.1.fantome",
+   "size": 1624861,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herrscher%20of%20Sentience%20Darius/herrscher-of-sentience-darius_0.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_1.0.0.fantome",
+   "size": 5551041,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herrscher%20of%20Sentience%20Darius/herrscher-of-sentience-darius_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_1.1.0.fantome",
+   "size": 3727432,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herrscher%20of%20Sentience%20Darius/herrscher-of-sentience-darius_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herrscher of Sentience Darius/herrscher-of-sentience-darius_1.2.0.fantome",
+   "size": 3727631,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herrscher%20of%20Sentience%20Darius/herrscher-of-sentience-darius_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce-1-3-0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce-1-3-0.fantome",
+   "size": 18974938,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce-1-3-0.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-0-1-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-0-1-by-rorotea.fantome",
+   "size": 8374053,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce-v1-0-1-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-1-0-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-1-0-by-rorotea.fantome",
+   "size": 13778750,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce-v1-1-0-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-2-0-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-2-0-by-rorotea.fantome",
+   "size": 15472265,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce-v1-2-0-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-2-1-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-2-1-by-rorotea.fantome",
+   "size": 15419205,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce-v1-2-1-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-2-2-by-rorotea.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce-v1-2-2-by-rorotea.fantome",
+   "size": 16677278,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce-v1-2-2-by-rorotea.fantome"
+  },
+  "RF_Storage1/Part3/Herta Jayce/herta-jayce_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Herta Jayce/herta-jayce_1.0.0.fantome",
+   "size": 13092920,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Herta%20Jayce/herta-jayce_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Amumu/hextech-chest-amumu_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Amumu/hextech-chest-amumu_1.0.0.fantome",
+   "size": 823192,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Amumu/hextech-chest-amumu_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Blitzcrank/hextech-chest-blitzcrank_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Blitzcrank/hextech-chest-blitzcrank_1.0.0.fantome",
+   "size": 1705750,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Blitzcrank/hextech-chest-blitzcrank_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Blitzcrank/hextech-chest-blitzcrank_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Blitzcrank/hextech-chest-blitzcrank_1.0.1.fantome",
+   "size": 1705750,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Blitzcrank/hextech-chest-blitzcrank_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Caitlyn/hextech-chest-caitlyn_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Caitlyn/hextech-chest-caitlyn_1.0.0.fantome",
+   "size": 3544599,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Caitlyn/hextech-chest-caitlyn_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Cho'Gath/hextech-chest-cho-gath_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Cho'Gath/hextech-chest-cho-gath_1.0.0.fantome",
+   "size": 2608769,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Cho'Gath/hextech-chest-cho-gath_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Gangplank/hextech-chest-gangplank_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Gangplank/hextech-chest-gangplank_1.0.0.fantome",
+   "size": 6496610,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Gangplank/hextech-chest-gangplank_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Gangplank/hextech-chest-gangplank_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Gangplank/hextech-chest-gangplank_1.0.1.fantome",
+   "size": 6496610,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Gangplank/hextech-chest-gangplank_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Gangplank/hextech-chest-gangplank_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Gangplank/hextech-chest-gangplank_1.0.2.fantome",
+   "size": 4767240,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Gangplank/hextech-chest-gangplank_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Gragas/hextech-chest-gragas_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Gragas/hextech-chest-gragas_1.0.0.fantome",
+   "size": 1070704,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Gragas/hextech-chest-gragas_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Hecarim/hextech-chest-hecarim_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Hecarim/hextech-chest-hecarim_1.0.0.fantome",
+   "size": 1491647,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Hecarim/hextech-chest-hecarim_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Heimerdinger/hextech-chest-heimerdinger_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Heimerdinger/hextech-chest-heimerdinger_1.0.0.fantome",
+   "size": 3740244,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Heimerdinger/hextech-chest-heimerdinger_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Heimerdinger/hextech-chest-heimerdinger_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Heimerdinger/hextech-chest-heimerdinger_1.0.1.fantome",
+   "size": 3740244,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Heimerdinger/hextech-chest-heimerdinger_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Heimerdinger/hextech-chest-heimerdinger_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Heimerdinger/hextech-chest-heimerdinger_1.0.2.fantome",
+   "size": 2703955,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Heimerdinger/hextech-chest-heimerdinger_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Jinx/hextech-chest-jinx_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Jinx/hextech-chest-jinx_1.0.0.fantome",
+   "size": 2928050,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Jinx/hextech-chest-jinx_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Jinx/hextech-chest-jinx_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Jinx/hextech-chest-jinx_1.0.1.fantome",
+   "size": 2380337,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Jinx/hextech-chest-jinx_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Kindred/hextech-chest-kindred_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Kindred/hextech-chest-kindred_1.0.0.fantome",
+   "size": 2895126,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Kindred/hextech-chest-kindred_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Kindred/hextech-chest-kindred_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Kindred/hextech-chest-kindred_1.0.1.fantome",
+   "size": 2895126,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Kindred/hextech-chest-kindred_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Kindred/hextech-chest-kindred_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Kindred/hextech-chest-kindred_1.0.2.fantome",
+   "size": 2364203,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Kindred/hextech-chest-kindred_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.0.fantome",
+   "size": 3592027,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Malphite/hextech-chest-malphite_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.1.fantome",
+   "size": 3592027,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Malphite/hextech-chest-malphite_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.2.fantome",
+   "size": 3592027,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Malphite/hextech-chest-malphite_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Malphite/hextech-chest-malphite_1.0.3.fantome",
+   "size": 2696490,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Malphite/hextech-chest-malphite_1.0.3.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.0.fantome",
+   "size": 3845272,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Maokai/hextech-chest-maokai_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.1.fantome",
+   "size": 3845272,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Maokai/hextech-chest-maokai_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.2.fantome",
+   "size": 3845272,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Maokai/hextech-chest-maokai_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Maokai/hextech-chest-maokai_1.0.3.fantome",
+   "size": 2700581,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Maokai/hextech-chest-maokai_1.0.3.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.0.fantome",
+   "size": 5232457,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.1.fantome",
+   "size": 20218897,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.2.fantome",
+   "size": 5255260,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.3.fantome",
+   "size": 20241695,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.3.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.4.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.4.fantome",
+   "size": 4368478,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.4.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.5.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.5.fantome",
+   "size": 19354913,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.5.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.6.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.6.fantome",
+   "size": 4311654,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.6.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.7.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.7.fantome",
+   "size": 19310940,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.7.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.8.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.8.fantome",
+   "size": 4311654,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.8.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.9.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/hextech-chest-mordekaiser_2.0.9.fantome",
+   "size": 19298090,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/hextech-chest-mordekaiser_2.0.9.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/mordekaiser-hextech-chest-v2-0-10-by-snorr.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/mordekaiser-hextech-chest-v2-0-10-by-snorr.fantome",
+   "size": 4634009,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/mordekaiser-hextech-chest-v2-0-10-by-snorr.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/mordekaiser-hextech-chest-v2-0-11-by-snorr.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/mordekaiser-hextech-chest-v2-0-11-by-snorr.fantome",
+   "size": 19247866,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/mordekaiser-hextech-chest-v2-0-11-by-snorr.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Mordekaiser/mordekaiser-hextech-chest-without-vo-v2-0-12-by-snorr.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Mordekaiser/mordekaiser-hextech-chest-without-vo-v2-0-12-by-snorr.fantome",
+   "size": 4407583,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Mordekaiser/mordekaiser-hextech-chest-without-vo-v2-0-12-by-snorr.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Neeko/hextech-chest-neeko_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Neeko/hextech-chest-neeko_1.0.0.fantome",
+   "size": 4345902,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Neeko/hextech-chest-neeko_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Neeko/hextech-chest-neeko_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Neeko/hextech-chest-neeko_1.0.1.fantome",
+   "size": 4345902,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Neeko/hextech-chest-neeko_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Neeko/hextech-chest-neeko_1.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Neeko/hextech-chest-neeko_1.0.3.fantome",
+   "size": 3415721,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Neeko/hextech-chest-neeko_1.0.3.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Orianna/hextech-chest-orianna_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Orianna/hextech-chest-orianna_1.0.0.fantome",
+   "size": 3141467,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Orianna/hextech-chest-orianna_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Orianna/hextech-chest-orianna_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Orianna/hextech-chest-orianna_1.0.1.fantome",
+   "size": 3141467,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Orianna/hextech-chest-orianna_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Orianna/hextech-chest-orianna_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Orianna/hextech-chest-orianna_1.0.2.fantome",
+   "size": 3269439,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Orianna/hextech-chest-orianna_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.0.fantome",
+   "size": 3263800,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Pantheon/hextech-chest-pantheon_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.1.fantome",
+   "size": 3263800,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Pantheon/hextech-chest-pantheon_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.2.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.2.fantome",
+   "size": 3263801,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Pantheon/hextech-chest-pantheon_1.0.2.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.3.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chest Pantheon/hextech-chest-pantheon_1.0.3.fantome",
+   "size": 3521937,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chest%20Pantheon/hextech-chest-pantheon_1.0.3.fantome"
+  },
+  "RF_Storage1/Part3/Hextech Chests Rift/hextech-chests-rift_1.0.0_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chests Rift/hextech-chests-rift_1.0.0_large_file.txt",
+   "size": 338,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chests%20Rift/hextech-chests-rift_1.0.0_large_file.txt"
+  },
+  "RF_Storage1/Part3/Hextech Chests Rift/hextech-chests-rift_1.0.2_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chests Rift/hextech-chests-rift_1.0.2_large_file.txt",
+   "size": 338,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chests%20Rift/hextech-chests-rift_1.0.2_large_file.txt"
+  },
+  "RF_Storage1/Part3/Hextech Chests Rift/hextech-chests-rift_1.0.3_large_file.txt": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hextech Chests Rift/hextech-chests-rift_1.0.3_large_file.txt",
+   "size": 338,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hextech%20Chests%20Rift/hextech-chests-rift_1.0.3_large_file.txt"
+  },
+  "RF_Storage1/Part3/HextechChestRick/hextech-chest-rick_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/HextechChestRick/hextech-chest-rick_1.0.0.fantome",
+   "size": 11826270,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/HextechChestRick/hextech-chest-rick_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hide Death Recap Showcase/hide-death-recap-showcase_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hide Death Recap Showcase/hide-death-recap-showcase_1.0.0.fantome",
+   "size": 32078,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hide%20Death%20Recap%20Showcase/hide-death-recap-showcase_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hide Death Recap Showcase/hide-death-recap-showcase_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hide Death Recap Showcase/hide-death-recap-showcase_1.1.0.fantome",
+   "size": 32054,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hide%20Death%20Recap%20Showcase/hide-death-recap-showcase_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hide Death Recap Showcase/hide-death-recap-showcase_1.1.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hide Death Recap Showcase/hide-death-recap-showcase_1.1.1.fantome",
+   "size": 32066,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hide%20Death%20Recap%20Showcase/hide-death-recap-showcase_1.1.1.fantome"
+  },
+  "RF_Storage1/Part3/Hifumi Ivern (Blue Archive)/hifumi-ivern-blue-archive_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hifumi Ivern (Blue Archive)/hifumi-ivern-blue-archive_1.0.0.fantome",
+   "size": 4564015,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hifumi%20Ivern%20(Blue%20Archive)/hifumi-ivern-blue-archive_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/High Noon Jax/high-noon-jax-1-0-1-valfren.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/High Noon Jax/high-noon-jax-1-0-1-valfren.fantome",
+   "size": 13130723,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/High%20Noon%20Jax/high-noon-jax-1-0-1-valfren.fantome"
+  },
+  "RF_Storage1/Part3/High Noon Jax/high-noon-jax-1-0-2-valfren.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/High Noon Jax/high-noon-jax-1-0-2-valfren.fantome",
+   "size": 10417352,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/High%20Noon%20Jax/high-noon-jax-1-0-2-valfren.fantome"
+  },
+  "RF_Storage1/Part3/Hina Jhin (Blue Archive)/hina-jhin-blue-archive_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hina Jhin (Blue Archive)/hina-jhin-blue-archive_1.0.0.fantome",
+   "size": 18769217,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hina%20Jhin%20(Blue%20Archive)/hina-jhin-blue-archive_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hina Miss Fortune (Blue Archive)/hina-miss-fortune-updated-vfx_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hina Miss Fortune (Blue Archive)/hina-miss-fortune-updated-vfx_1.0.0.fantome",
+   "size": 2832826,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hina%20Miss%20Fortune%20(Blue%20Archive)/hina-miss-fortune-updated-vfx_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hina Miss Fortune (Blue Archive)/hina-miss-fortune-updated-vfx_1.0.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hina Miss Fortune (Blue Archive)/hina-miss-fortune-updated-vfx_1.0.1.fantome",
+   "size": 3183707,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hina%20Miss%20Fortune%20(Blue%20Archive)/hina-miss-fortune-updated-vfx_1.0.1.fantome"
+  },
+  "RF_Storage1/Part3/Hina Miss Fortune (Blue Archive)/hina-miss-fortune-updated-vfx_4.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hina Miss Fortune (Blue Archive)/hina-miss-fortune-updated-vfx_4.0.0.fantome",
+   "size": 3180080,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hina%20Miss%20Fortune%20(Blue%20Archive)/hina-miss-fortune-updated-vfx_4.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Aki Rosenthal Irelia/hololive-aki-rosenthal-irelia_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Aki Rosenthal Irelia/hololive-aki-rosenthal-irelia_1.1.0.fantome",
+   "size": 34588320,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Aki%20Rosenthal%20Irelia/hololive-aki-rosenthal-irelia_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Aki Rosenthal Irelia/hololive-aki-rosenthal-irelia_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Aki Rosenthal Irelia/hololive-aki-rosenthal-irelia_1.2.0.fantome",
+   "size": 34591592,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Aki%20Rosenthal%20Irelia/hololive-aki-rosenthal-irelia_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/hololive-amane-kanata-pantheon_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/hololive-amane-kanata-pantheon_1.1.0.fantome",
+   "size": 11324431,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Amane%20Kanata%20Pantheon/hololive-amane-kanata-pantheon_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/hololive-amane-kanata-pantheon_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/hololive-amane-kanata-pantheon_1.2.0.fantome",
+   "size": 11325641,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Amane%20Kanata%20Pantheon/hololive-amane-kanata-pantheon_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/pantheon_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/pantheon_1.1.0.fantome",
+   "size": 11324431,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Amane%20Kanata%20Pantheon/pantheon_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/pantheon_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Amane Kanata Pantheon/pantheon_1.2.0.fantome",
+   "size": 11325641,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Amane%20Kanata%20Pantheon/pantheon_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Gawr Gura Fizz/hololive-gawr-gura-fizz_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Gawr Gura Fizz/hololive-gawr-gura-fizz_1.1.0.fantome",
+   "size": 8899065,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Gawr%20Gura%20Fizz/hololive-gawr-gura-fizz_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Gawr Gura Nidalee/hololive-gawr-gura-nidalee_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Gawr Gura Nidalee/hololive-gawr-gura-nidalee_1.1.0.fantome",
+   "size": 9523931,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Gawr%20Gura%20Nidalee/hololive-gawr-gura-nidalee_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/hololive-hakui-koyori-renata-glasc_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/hololive-hakui-koyori-renata-glasc_1.2.0.fantome",
+   "size": 16512759,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hakui%20Koyori%20Renata%20Glasc/hololive-hakui-koyori-renata-glasc_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/hololive-hakui-koyori-renata-glasc_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/hololive-hakui-koyori-renata-glasc_1.3.0.fantome",
+   "size": 16514458,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hakui%20Koyori%20Renata%20Glasc/hololive-hakui-koyori-renata-glasc_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/renata-glasc_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/renata-glasc_1.2.0.fantome",
+   "size": 16512759,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hakui%20Koyori%20Renata%20Glasc/renata-glasc_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/renata-glasc_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hakui Koyori Renata Glasc/renata-glasc_1.3.0.fantome",
+   "size": 16514458,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hakui%20Koyori%20Renata%20Glasc/renata-glasc_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Headpats Ouro Kronii Zilean/hololive-headpats-ouro-kronii-zilean_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Headpats Ouro Kronii Zilean/hololive-headpats-ouro-kronii-zilean_1.2.0.fantome",
+   "size": 3764221,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Headpats%20Ouro%20Kronii%20Zilean/hololive-headpats-ouro-kronii-zilean_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hoshimachi Suisei Alistar/hololive-hoshimachi-suisei-alistar_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hoshimachi Suisei Alistar/hololive-hoshimachi-suisei-alistar_1.1.0.fantome",
+   "size": 8629035,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hoshimachi%20Suisei%20Alistar/hololive-hoshimachi-suisei-alistar_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hoshimachi Suisei Darius/hololive-hoshimachi-suisei-darius_1.4.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hoshimachi Suisei Darius/hololive-hoshimachi-suisei-darius_1.4.0.fantome",
+   "size": 9746046,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hoshimachi%20Suisei%20Darius/hololive-hoshimachi-suisei-darius_1.4.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hoshimachi Suisei Olaf/hololive-hoshimachi-suisei-olaf_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hoshimachi Suisei Olaf/hololive-hoshimachi-suisei-olaf_1.2.0.fantome",
+   "size": 4994887,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hoshimachi%20Suisei%20Olaf/hololive-hoshimachi-suisei-olaf_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Hoshimachi Suisei Olaf/hololive-hoshimachi-suisei-olaf_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Hoshimachi Suisei Olaf/hololive-hoshimachi-suisei-olaf_1.3.0.fantome",
+   "size": 6607273,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Hoshimachi%20Suisei%20Olaf/hololive-hoshimachi-suisei-olaf_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Housho Marine Fiora/hololive-housho-marine-fiora_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Housho Marine Fiora/hololive-housho-marine-fiora_1.2.0.fantome",
+   "size": 5604485,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Housho%20Marine%20Fiora/hololive-housho-marine-fiora_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Housho Marine Fiora/hololive-housho-marine-fiora_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Housho Marine Fiora/hololive-housho-marine-fiora_1.3.0.fantome",
+   "size": 5604921,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Housho%20Marine%20Fiora/hololive-housho-marine-fiora_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Housho Marrine Gangplank/hololive-housho-marrine-gangplank_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Housho Marrine Gangplank/hololive-housho-marrine-gangplank_1.0.0.fantome",
+   "size": 10229488,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Housho%20Marrine%20Gangplank/hololive-housho-marrine-gangplank_1.0.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Housho Marrine Gangplank/hololive-housho-marrine-gangplank_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Housho Marrine Gangplank/hololive-housho-marrine-gangplank_1.1.0.fantome",
+   "size": 12778987,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Housho%20Marrine%20Gangplank/hololive-housho-marrine-gangplank_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Houshou Marine GangplankV2.0/hololive-houshou-marine-gangplank-v2-0_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Houshou Marine GangplankV2.0/hololive-houshou-marine-gangplank-v2-0_1.2.0.fantome",
+   "size": 13049259,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Houshou%20Marine%20GangplankV2.0/hololive-houshou-marine-gangplank-v2-0_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Houshou Marine GangplankV2.0/hololive-houshou-marine-gangplank-v2-0_1.2.0_[1.2.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Houshou Marine GangplankV2.0/hololive-houshou-marine-gangplank-v2-0_1.2.0_[1.2.0].fantome",
+   "size": 13049259,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Houshou%20Marine%20GangplankV2.0/hololive-houshou-marine-gangplank-v2-0_1.2.0_%5B1.2.0%5D.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Houshou Marine Miss Fortune/hololive-houshou-marine-miss-fortune_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Houshou Marine Miss Fortune/hololive-houshou-marine-miss-fortune_1.2.0.fantome",
+   "size": 5892604,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Houshou%20Marine%20Miss%20Fortune/hololive-houshou-marine-miss-fortune_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Inugami Korone Galio/hololive-inugami-korone-galio_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Inugami Korone Galio/hololive-inugami-korone-galio_1.1.0.fantome",
+   "size": 16385018,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Inugami%20Korone%20Galio/hololive-inugami-korone-galio_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Inugami Korone Lee Sin/hololive-inugami-korone-lee-sin_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Inugami Korone Lee Sin/hololive-inugami-korone-lee-sin_1.2.0.fantome",
+   "size": 11087929,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Inugami%20Korone%20Lee%20Sin/hololive-inugami-korone-lee-sin_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Inugami Korone Nasus/hololive-inugami-korone-nasus_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Inugami Korone Nasus/hololive-inugami-korone-nasus_1.3.0.fantome",
+   "size": 13175143,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Inugami%20Korone%20Nasus/hololive-inugami-korone-nasus_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Inugami Korone Nocturne/hololive-inugami-korone-nocturne_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Inugami Korone Nocturne/hololive-inugami-korone-nocturne_1.1.0.fantome",
+   "size": 8450333,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Inugami%20Korone%20Nocturne/hololive-inugami-korone-nocturne_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Aatrox/aatrox_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Aatrox/aatrox_1.1.0.fantome",
+   "size": 29434910,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Aatrox/aatrox_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Aatrox/hololive-kazama-iroha-aatrox_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Aatrox/hololive-kazama-iroha-aatrox_1.1.0.fantome",
+   "size": 29434910,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Aatrox/hololive-kazama-iroha-aatrox_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Akali/akali_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Akali/akali_1.1.0.fantome",
+   "size": 13800238,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Akali/akali_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Akali/hololive-kazama-iroha-akali_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Akali/hololive-kazama-iroha-akali_1.1.0.fantome",
+   "size": 13800238,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Akali/hololive-kazama-iroha-akali_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/hololive-kazama-iroha-master-yi_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/hololive-kazama-iroha-master-yi_1.1.0.fantome",
+   "size": 7286887,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Master%20Yi/hololive-kazama-iroha-master-yi_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/hololive-kazama-iroha-master-yi_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/hololive-kazama-iroha-master-yi_1.2.0.fantome",
+   "size": 7287405,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Master%20Yi/hololive-kazama-iroha-master-yi_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/master-yi_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/master-yi_1.1.0.fantome",
+   "size": 7286887,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Master%20Yi/master-yi_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/master-yi_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Master Yi/master-yi_1.2.0.fantome",
+   "size": 7287405,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Master%20Yi/master-yi_1.2.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Zed/hololive-kazama-iroha-zed_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Zed/hololive-kazama-iroha-zed_1.1.0.fantome",
+   "size": 9199144,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Zed/hololive-kazama-iroha-zed_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kazama Iroha Zed/zed_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kazama Iroha Zed/zed_1.1.0.fantome",
+   "size": 9199144,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kazama%20Iroha%20Zed/zed_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kiara Takanashi Leona/hololive-kiara-takanashi-leona_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kiara Takanashi Leona/hololive-kiara-takanashi-leona_1.1.0.fantome",
+   "size": 18643940,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kiara%20Takanashi%20Leona/hololive-kiara-takanashi-leona_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kiryu Coco Shyvana/hololive-kiryu-coco-shyvana_1.3.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kiryu Coco Shyvana/hololive-kiryu-coco-shyvana_1.3.0.fantome",
+   "size": 6972142,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kiryu%20Coco%20Shyvana/hololive-kiryu-coco-shyvana_1.3.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kobo Kanaeru Nami/hololive-kobo-kanaeru-nami_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kobo Kanaeru Nami/hololive-kobo-kanaeru-nami_1.1.0.fantome",
+   "size": 6087167,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kobo%20Kanaeru%20Nami/hololive-kobo-kanaeru-nami_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive Kobo Kanaeru Nami/nami_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive Kobo Kanaeru Nami/nami_1.1.0.fantome",
+   "size": 6087167,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20Kobo%20Kanaeru%20Nami/nami_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive LA+ Darkness Swain/hololive-la-darkness-swain_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive LA+ Darkness Swain/hololive-la-darkness-swain_1.1.0.fantome",
+   "size": 25717125,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20LA%2B%20Darkness%20Swain/hololive-la-darkness-swain_1.1.0.fantome"
+  },
+  "RF_Storage1/Part3/Hololive LA+ Darkness Swain/hololive-la-darkness-swain_1.2.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part3/Hololive LA+ Darkness Swain/hololive-la-darkness-swain_1.2.0.fantome",
+   "size": 28286599,
+   "first_seen": "2026-12-29T18:20:46.827Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part3/Hololive%20LA%2B%20Darkness%20Swain/hololive-la-darkness-swain_1.2.0.fantome"
   }
  },
  "images": {
