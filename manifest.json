@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-29T20:35:01.533Z",
+ "updated_at": "2026-12-29T23:10:02.905Z",
  "repo_bytes": {
-  "autrex-mods-1": 75997552728
+  "autrex-mods-1": 76000953098
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -79617,9 +79617,17 @@
    "first_seen": "2026-12-28T21:05:28.810Z",
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/1c864065-9ef8-4608-9358-5442f50d35a0.png",
    "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/1c864065-9ef8-4608-9358-5442f50d35a0.png"
+  },
+  "c198701d-383d-45e0-b7c3-95670a673604.png": {
+   "repo": "autrex-mods-1",
+   "size": 3400370,
+   "first_seen": "2026-12-29T23:10:02.905Z",
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/images/c198701d-383d-45e0-b7c3-95670a673604.png",
+   "cdn_url": "https://cdn.jsdelivr.net/gh/Spryzenweb/autrex-mods-1@main/images/c198701d-383d-45e0-b7c3-95670a673604.png"
   }
  },
  "image_keys": [
+  "c198701d-383d-45e0-b7c3-95670a673604.png",
   "2657a02c-7295-4212-9215-2b75496a4ccb.png",
   "10584333-3407-461b-9f49-17cb1387a342.png",
   "3d15956d-11ba-42b3-ab3f-05bca71e6034.png",
@@ -80098,9 +80106,8 @@
   "f9095e3c-ea59-4b90-9300-c1d359cce6d7.png",
   "ffde4b16-6796-481e-c27b-6fad95be0000.webp",
   "6371ecea-5973-4cfe-9d53-b348371980ed.png",
-  "8a5fa10d-e638-46f4-82dc-71d3e8b2a991.png",
-  "1c864065-9ef8-4608-9358-5442f50d35a0.png"
+  "8a5fa10d-e638-46f4-82dc-71d3e8b2a991.png"
  ],
- "image_total": 3389,
- "images_crawled_at": "2026-12-29T17:47:36.225Z"
+ "image_total": 3390,
+ "images_crawled_at": "2026-12-29T23:09:54.882Z"
 }
