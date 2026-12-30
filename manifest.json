@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2026-12-30T09:14:52.887Z",
+ "updated_at": "2026-12-30T09:15:28.611Z",
  "repo_bytes": {
-  "autrex-mods-1": 76341330933
+  "autrex-mods-1": 76408551436
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -76789,6 +76789,46 @@
    "first_seen": "2026-12-29T23:15:45.170Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/transparant%20hud/transparant_hud_16.23.3.fantome"
+  },
+  "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard Udyr_3.24.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part1/Old Spirit Guard Udyr/Old Spirit Guard Udyr_3.24.0.fantome",
+   "size": 18836347,
+   "first_seen": "2026-12-30T09:15:28.611Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part1/Old%20Spirit%20Guard%20Udyr/Old%20Spirit%20Guard%20Udyr_3.24.0.fantome"
+  },
+  "RF_Storage1/Part5/Infernus Tanjiro Kamado/Infernus Tanjiro Kamado.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Infernus Tanjiro Kamado/Infernus Tanjiro Kamado.zip",
+   "size": 36568290,
+   "first_seen": "2026-12-30T09:15:28.611Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Infernus%20Tanjiro%20Kamado/Infernus%20Tanjiro%20Kamado.zip"
+  },
+  "RF_Storage1/Part5/Pearl soulfighter Samira, League of Legends mod by Myitraxz/pearl-soulfighter-samira_1.0.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Pearl soulfighter Samira, League of Legends mod by Myitraxz/pearl-soulfighter-samira_1.0.0.fantome",
+   "size": 2236799,
+   "first_seen": "2026-12-30T09:15:28.611Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Pearl%20soulfighter%20Samira%2C%20League%20of%20Legends%20mod%20by%20Myitraxz/pearl-soulfighter-samira_1.0.0.fantome"
+  },
+  "RF_Storage1/Part5/Pearl soulfighter Samira, League of Legends mod by Myitraxz/pearl-soulfighter-samira_1.1.0.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Pearl soulfighter Samira, League of Legends mod by Myitraxz/pearl-soulfighter-samira_1.1.0.fantome",
+   "size": 4802747,
+   "first_seen": "2026-12-30T09:15:28.611Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Pearl%20soulfighter%20Samira%2C%20League%20of%20Legends%20mod%20by%20Myitraxz/pearl-soulfighter-samira_1.1.0.fantome"
+  },
+  "RF_Storage1/Part5/Pearl soulfighter Samira, League of Legends mod by Myitraxz/pearl-soulfighter-samira_1.1.1.fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Pearl soulfighter Samira, League of Legends mod by Myitraxz/pearl-soulfighter-samira_1.1.1.fantome",
+   "size": 4776320,
+   "first_seen": "2026-12-30T09:15:28.611Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Pearl%20soulfighter%20Samira%2C%20League%20of%20Legends%20mod%20by%20Myitraxz/pearl-soulfighter-samira_1.1.1.fantome"
   }
  },
  "images": {
