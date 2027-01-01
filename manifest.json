@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2027-01-01T09:24:44.610Z",
+ "updated_at": "2027-01-01T09:24:56.272Z",
  "repo_bytes": {
-  "autrex-mods-1": 76448200673
+  "autrex-mods-1": 76434135162
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -76837,14 +76837,6 @@
    "first_seen": "2026-12-31T09:19:30.890Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Silver%20Rem/Silver%20Rem.zip"
-  },
-  "RF_Storage1/Part5/Shiv Denji/Shiv Denji.zip": {
-   "repo": "autrex-mods-1",
-   "path": "RF_Storage1/Part5/Shiv Denji/Shiv Denji.zip",
-   "size": 14065511,
-   "first_seen": "2027-01-01T09:24:44.610Z",
-   "gone_from_source": false,
-   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Shiv%20Denji/Shiv%20Denji.zip"
   }
  },
  "images": {
@@ -80720,5 +80712,5 @@
   "ffde4b16-6796-481e-c27b-6fad95be0000.webp"
  ],
  "image_total": 3392,
- "images_crawled_at": "2027-01-01T09:24:19.001Z"
+ "images_crawled_at": "2027-01-01T09:24:56.271Z"
 }
