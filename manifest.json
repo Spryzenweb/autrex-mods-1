@@ -1,9 +1,9 @@
 {
  "version": 1,
  "source": "MelancholySlime/RuneForge-Mod-Storage",
- "updated_at": "2027-01-02T09:01:15.775Z",
+ "updated_at": "2027-01-02T09:01:36.422Z",
  "repo_bytes": {
-  "autrex-mods-1": 76451665060
+  "autrex-mods-1": 76504867381
  },
  "files": {
   "RF_Storage1/Part1/Abyssal Buccaneer Kled/abyssal-kled-repathed.fantome": {
@@ -76845,6 +76845,30 @@
    "first_seen": "2027-01-01T09:27:00.567Z",
    "gone_from_source": false,
    "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Shiv%20Denji/Shiv%20Denji.zip"
+  },
+  "RF_Storage1/Part4/Yuulaf (Yuumi as Olaf)/Yuulaf_[1.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/Yuulaf (Yuumi as Olaf)/Yuulaf_[1.0.0].fantome",
+   "size": 9453247,
+   "first_seen": "2027-01-02T09:01:36.422Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/Yuulaf%20(Yuumi%20as%20Olaf)/Yuulaf_%5B1.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part4/yett (Yuumi as Sett)/Yett_[1.0.0].fantome": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part4/yett (Yuumi as Sett)/Yett_[1.0.0].fantome",
+   "size": 20973493,
+   "first_seen": "2027-01-02T09:01:36.422Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part4/yett%20(Yuumi%20as%20Sett)/Yett_%5B1.0.0%5D.fantome"
+  },
+  "RF_Storage1/Part5/Celeste Frieren/Celeste Frieren.zip": {
+   "repo": "autrex-mods-1",
+   "path": "RF_Storage1/Part5/Celeste Frieren/Celeste Frieren.zip",
+   "size": 22775581,
+   "first_seen": "2027-01-02T09:01:36.422Z",
+   "gone_from_source": false,
+   "raw_url": "https://raw.githubusercontent.com/Spryzenweb/autrex-mods-1/main/RF_Storage1/Part5/Celeste%20Frieren/Celeste%20Frieren.zip"
   }
  },
  "images": {
